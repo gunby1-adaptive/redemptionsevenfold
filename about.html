@@ -142,8 +142,21 @@
   }
 
   .hand { font-family: var(--font-marker); color: var(--gold); font-size: 1.04em; line-height: 1.4; }
-  nav .navlink { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; color: var(--paper); padding: 0.4rem 0.2rem; border-bottom: 1.5px solid var(--gold); display: none; }
-  @media (min-width: 640px) { nav .navlink { display: inline-block; } }
+
+  nav .menu { display: none; position: absolute; top: 100%; right: 0.8rem; flex-direction: column; gap: 0.2rem; padding: 0.8rem 1.2rem; background: rgba(20,17,13,0.96); border: 1px solid var(--line); border-radius: 3px; box-shadow: 0 14px 34px rgba(0,0,0,0.55); }
+  nav .menu.open { display: flex; }
+  nav .menu a { font-family: var(--font-mono); font-size: 1.32rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; color: var(--paper); padding: 0.45rem 0; white-space: nowrap; border-bottom: 2px solid transparent; }
+  nav .menu a:hover, nav .menu a[aria-current] { color: var(--gold); }
+  nav .menu a.soon { opacity: 0.55; cursor: default; }
+  nav .menu-btn { font-family: var(--font-mono); font-size: 0.74rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--paper); background: rgba(14,12,9,0.5); border: 1.5px solid rgba(239,230,207,0.6); border-radius: 2px; padding: 0.55rem 0.7rem; cursor: pointer; }
+  nav .menu-btn[aria-expanded="true"] { background: var(--gold); color: var(--ink); border-color: var(--gold); }
+  @media (max-width: 639px) { nav .nav-right > .btn { display: none; } }
+  @media (min-width: 1280px) {
+    nav .menu { display: flex; position: static; flex-direction: row; gap: 1.6rem; padding: 0; background: none; border: 0; box-shadow: none; margin-right: 0.6rem; }
+    nav .menu a { padding: 0.2rem 0; text-shadow: 0 1px 10px rgba(0,0,0,0.8); }
+    nav .menu a:hover, nav .menu a[aria-current] { border-bottom-color: var(--gold); }
+    nav .menu-btn { display: none; }
+  }
   .bg { position: fixed; inset: 0; z-index: -2; background: #0e0c09 url(media/reel-poster.jpg) center / cover; }
   .bg-scrim { position: fixed; inset: 0; z-index: -1; background: rgba(14,12,9,0.78); }
   .a-hero { padding-top: clamp(8rem, 18vw, 12rem); padding-bottom: clamp(3rem, 7vw, 5rem); }
@@ -199,8 +212,16 @@
 <nav>
   <a class="wordmark" href="index.html" aria-label="Redemption Sevenfold, home"><img src="media/art/logo.svg" alt="Redemption Sevenfold" width="345" height="126"></a>
   <div class="nav-right">
-    <a class="navlink" href="index.html">Home</a>
-    <button class="radio" id="radio" type="button" aria-label="Play KJAH, Dance For JAH" aria-pressed="false" hidden>
+  <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <div class="menu" id="menu">
+    <a href="index.html" >Home</a>
+    <a href="about.html" aria-current="page">About</a>
+    <a href="https://music.apple.com/us/search?term=Redemption%20Sevenfold" target="_blank" rel="noopener">Music</a>
+    <a href="about.html#photos">Gallery</a>
+    <a href="index.html#book">Booking</a>
+    <a href="#" class="soon" aria-disabled="true" title="Coming soon">Management</a>
+  </div>
+      <button class="radio" id="radio" type="button" aria-label="Play KJAH, Dance For JAH" aria-pressed="false" hidden>
       <span class="radio-grille" aria-hidden="true"></span>
       <span class="radio-dial" aria-hidden="true">KJAH</span>
       <span class="radio-eq" aria-hidden="true"><i></i><i></i><i></i></span>
@@ -450,6 +471,16 @@
     var timer;
     window.addEventListener('resize', function () { clearTimeout(timer); timer = setTimeout(fit, 150); });
     if (document.fonts && document.fonts.ready) { document.fonts.ready.then(fit); } else { fit(); }
+  })();
+
+  // Menu: inline on wide screens, a dropdown on narrow ones. Management is a placeholder until its link is decided.
+  (function () {
+    var btn = document.getElementById('menuBtn'), menu = document.getElementById('menu'); if (!btn) return;
+    function set(o) { menu.classList.toggle('open', o); btn.setAttribute('aria-expanded', o ? 'true' : 'false'); }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); set(!menu.classList.contains('open')); });
+    document.addEventListener('click', function (e) { if (!menu.contains(e.target)) set(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+    menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function (e) { if (a.classList.contains('soon')) { e.preventDefault(); return; } set(false); }); });
   })();
 </script>
 </body>

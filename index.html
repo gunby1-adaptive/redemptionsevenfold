@@ -92,8 +92,20 @@
   .wordmark img { display: block; height: 34px; width: auto; filter: drop-shadow(0 2px 8px rgba(0,0,0,0.55)); }
   .wordmark span { color: var(--gold); }
   .wordmark { text-shadow: 0 1px 10px rgba(0,0,0,0.75); }
-  nav .navlink { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; color: var(--paper); padding: 0.4rem 0.2rem; border-bottom: 1.5px solid var(--gold); display: none; text-shadow: 0 1px 8px rgba(0,0,0,0.7); }
-  @media (min-width: 640px) { nav .navlink { display: inline-block; } }
+  nav .menu { display: none; position: absolute; top: 100%; right: 0.8rem; flex-direction: column; gap: 0.2rem; padding: 0.8rem 1.2rem; background: rgba(20,17,13,0.96); border: 1px solid var(--line); border-radius: 3px; box-shadow: 0 14px 34px rgba(0,0,0,0.55); }
+  nav .menu.open { display: flex; }
+  nav .menu a { font-family: var(--font-mono); font-size: 1.32rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; color: var(--paper); padding: 0.45rem 0; white-space: nowrap; border-bottom: 2px solid transparent; }
+  nav .menu a:hover, nav .menu a[aria-current] { color: var(--gold); }
+  nav .menu a.soon { opacity: 0.55; cursor: default; }
+  nav .menu-btn { font-family: var(--font-mono); font-size: 0.74rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--paper); background: rgba(14,12,9,0.5); border: 1.5px solid rgba(239,230,207,0.6); border-radius: 2px; padding: 0.55rem 0.7rem; cursor: pointer; }
+  nav .menu-btn[aria-expanded="true"] { background: var(--gold); color: var(--ink); border-color: var(--gold); }
+  @media (max-width: 639px) { nav .nav-right > .btn { display: none; } }
+  @media (min-width: 1280px) {
+    nav .menu { display: flex; position: static; flex-direction: row; gap: 1.6rem; padding: 0; background: none; border: 0; box-shadow: none; margin-right: 0.6rem; }
+    nav .menu a { padding: 0.2rem 0; text-shadow: 0 1px 10px rgba(0,0,0,0.8); }
+    nav .menu a:hover, nav .menu a[aria-current] { border-bottom-color: var(--gold); }
+    nav .menu-btn { display: none; }
+  }
   nav .btn { padding: 0.6rem 0.9rem; font-size: 0.64rem; white-space: nowrap; }
   .nav-right { display: flex; align-items: center; gap: 0.8rem; margin-left: auto; }
 
@@ -307,6 +319,8 @@
   .kit .meta { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--paper-dim); text-align: right; }
 
   /* ---------- CHECK YOUR DATE (collapsed panel) ---------- */
+  .mgmt { display: inline-block; margin-bottom: 1.6rem; font-family: var(--font-mono); font-size: 1.32rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; color: var(--gold); border-bottom: 2px solid var(--gold); padding-bottom: 0.15rem; }
+  .mgmt.soon { opacity: 0.6; cursor: default; }
   details.panel { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
   details.panel summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.6rem 0; }
   details.panel summary::-webkit-details-marker { display: none; }
@@ -434,7 +448,14 @@
 <nav>
   <a class="wordmark" href="#top" aria-label="Redemption Sevenfold, back to top"><img src="media/art/logo.svg" alt="Redemption Sevenfold" width="345" height="126"></a>
   <div class="nav-right">
-  <a class="navlink" href="about.html">About</a>
+  <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <div class="menu" id="menu">
+    <a href="about.html">About</a>
+    <a href="https://music.apple.com/us/search?term=Redemption%20Sevenfold" target="_blank" rel="noopener">Music</a>
+    <a href="about.html#photos">Gallery</a>
+    <a href="#book">Booking</a>
+    <a href="#" class="soon" aria-disabled="true" title="Coming soon">Management</a>
+  </div>
   <!-- KJAH radio: controls the same song as the CD. Hidden until media/dance-for-jah.mp3 exists. -->
   <button class="radio" id="radio" type="button" aria-label="Play KJAH, Dance For JAH" aria-pressed="false" hidden>
     <span class="radio-grille" aria-hidden="true"></span>
@@ -695,6 +716,8 @@
 
 <section class="alt" id="book-section">
   <div class="wrap">
+    <!-- Management link: destination to be decided in a few days. Add the URL to href and remove class "soon". -->
+    <a class="mgmt soon" href="#" aria-disabled="true">Management</a>
     <details class="panel" id="book">
       <summary><h2 class="title">Check your date</h2></summary>
       <div class="book-grid">
@@ -916,6 +939,17 @@
     ].join('\n');
     window.location.href = 'mailto:contact@redemptionsevenfold.band?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
   });
+
+  document.querySelectorAll('a.soon').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); }); });
+  // Menu: inline on wide screens, a dropdown on narrow ones. Management is a placeholder until its link is decided.
+  (function () {
+    var btn = document.getElementById('menuBtn'), menu = document.getElementById('menu'); if (!btn) return;
+    function set(o) { menu.classList.toggle('open', o); btn.setAttribute('aria-expanded', o ? 'true' : 'false'); }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); set(!menu.classList.contains('open')); });
+    document.addEventListener('click', function (e) { if (!menu.contains(e.target)) set(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+    menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function (e) { if (a.classList.contains('soon')) { e.preventDefault(); return; } set(false); }); });
+  })();
 </script>
 <dialog class="lightbox" id="lightbox" aria-label="Poster viewer">
   <button class="lb-btn lb-close" type="button" aria-label="Close">&times;</button>
