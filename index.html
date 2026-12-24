@@ -239,7 +239,15 @@
   .walker.ltr-face { animation-name: walk-l; }
   .walker img { display: block; width: 100%; height: auto; transform-origin: 50% 100%; animation: step 0.46s ease-in-out infinite alternate; }
   .boombox { left: 2.5%; bottom: calc(5.5rem - 26px - 8px); width: var(--w, 120px); }
+  .boombox { z-index: 3; transform-origin: 50% 100%; animation: thump 0.9s ease-out infinite; }
   .boombox img { display: block; width: 100%; height: auto; }
+  .boombox .ring { position: absolute; width: 27%; aspect-ratio: 1; border: 2px solid rgba(239,230,207,0.8); border-radius: 50%; transform: translate(-50%, -50%) scale(0.55); opacity: 0; animation: ring 0.9s ease-out infinite; }
+  .boombox .ring.l { left: 15%; top: 52%; }
+  .boombox .ring.r { left: 69%; top: 70%; }
+  .boombox .ring.l2 { left: 15%; top: 52%; animation-delay: 0.45s; }
+  .boombox .ring.r2 { left: 69%; top: 70%; animation-delay: 0.45s; }
+  @keyframes thump { 0% { transform: scale(1.035, 0.975); } 18% { transform: scale(0.985, 1.02); } 40%, 100% { transform: scale(1); } }
+  @keyframes ring { 0% { transform: translate(-50%, -50%) scale(0.55); opacity: 0.9; } 100% { transform: translate(-50%, -50%) scale(1.5); opacity: 0; } }
   .wing-n, .wing-f { transform-box: view-box; }
   .wing-n { transform-origin: 104px 60px; animation: flap 0.5s ease-in-out infinite alternate; }
   .wing-f { transform-origin: 104px 74px; animation: flap2 0.5s ease-in-out infinite alternate; }
@@ -250,7 +258,7 @@
   @keyframes walk-r { 0% { transform: translateX(-260px); } 100% { transform: translateX(calc(100vw + 40px)); } }
   @keyframes walk-l { 0% { transform: translateX(calc(100vw + 40px)); } 100% { transform: translateX(-260px); } }
   @keyframes step { from { transform: translateY(0) rotate(-1.3deg); } to { transform: translateY(-5px) rotate(1.3deg); } }
-  .fence:not(.is-in) .parrot, .fence:not(.is-in) .walker, .fence:not(.is-in) .walker img, .fence:not(.is-in) .art svg, .fence:not(.is-in) .art svg * { animation-play-state: paused; }
+  .fence:not(.is-in) .parrot, .fence:not(.is-in) .boombox, .fence:not(.is-in) .boombox .ring, .fence:not(.is-in) .walker, .fence:not(.is-in) .walker img, .fence:not(.is-in) .art svg, .fence:not(.is-in) .art svg * { animation-play-state: paused; }
 
   /* ---------- BOOKING QUESTIONS ---------- */
   .glance { display: grid; gap: 2.2rem 2rem; grid-template-columns: 1fr; }
@@ -369,7 +377,7 @@
   }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .cd-disc, .radio-eq i, .wing-n, .wing-f, .parrot svg, .walker img { animation: none; }
+    .cd-disc, .radio-eq i, .wing-n, .wing-f, .parrot svg, .walker img, .boombox, .boombox .ring { animation: none; }
     .parrot, .walker { animation: none; left: var(--x, 20%); }
     .btn, .btn:hover { transition: none; }
   }
@@ -574,7 +582,7 @@
       <g class="wing-n"><path d="M104 62 L 86 12 L 76 28 L 62 8 L 54 30 L 36 16 L 42 44 L 20 40 L 38 64 L 62 72 Z"/><path d="M98 56 L 72 28 M92 62 L 56 42 M86 66 L 44 56" fill="none" stroke-width="2.2"/><circle cx="70" cy="50" r="2.4" fill="#efe6cf" stroke="none"/><circle cx="82" cy="40" r="2.4" fill="#efe6cf" stroke="none"/></g>
     </svg>
   </div>
-  <div class="art boombox" style="--w:160px" aria-hidden="true"><img src="media/art/boombox.png" alt="" width="380" height="293"></div>
+  <div class="art boombox" style="--w:160px" aria-hidden="true"><img src="media/art/boombox.png" alt="" width="380" height="293"><i class="ring l"></i><i class="ring r"></i><i class="ring l2"></i><i class="ring r2"></i></div>
   <div class="art walker" style="--w:200px;--dur:28s;--delay:-4s;--x:40%" aria-hidden="true"><img src="media/art/pattern-dog.png" alt="" width="631" height="350"></div>
   <div class="art walker ltr-face" style="--w:176px;--dur:36s;--delay:-20s;--x:62%" aria-hidden="true"><img src="media/art/chameleon.png" alt="" width="605" height="349"></div>
   <div class="art walker ltr-face" style="--w:190px;--dur:32s;--delay:-11s;--x:24%" aria-hidden="true"><img src="media/art/black-dog.png" alt="" width="619" height="345"></div>
