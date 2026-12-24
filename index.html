@@ -213,8 +213,27 @@
   .photo { position: relative; overflow: hidden; background: #000; aspect-ratio: 4/3; margin: 0; }
   .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .photo figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 1.4rem 0.8rem 0.6rem; background: linear-gradient(to top, rgba(0,0,0,0.78), transparent); font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--paper); }
-  .film { display: flex; align-items: center; gap: 1.4rem; margin-top: clamp(2.6rem, 6vw, 4rem); }
-  .film img { width: 92px; height: auto; flex: none; display: block; border-radius: 2px; box-shadow: 0 10px 26px rgba(0,0,0,0.5); }
+  .film { display: flex; flex-direction: column; align-items: flex-start; gap: 1.6rem; margin-top: clamp(2.6rem, 6vw, 4rem); }
+  @media (min-width: 640px) { .film { flex-direction: row; align-items: center; gap: 2.2rem; } }
+  .marquee { position: relative; display: block; flex: none; width: 244px; padding: 30px 30px 30px; text-decoration: none; background: linear-gradient(145deg, #f7cf5a, #f0b52a 45%, #b9801a); border-radius: 8px; box-shadow: 0 14px 34px rgba(0,0,0,0.6), inset 0 0 0 3px #7a5410, inset 0 0 0 5px #f9dc86; }
+  .marquee:hover, .marquee:focus-visible { transform: translateY(-3px) rotate(-0.6deg); }
+  .marquee { transition: transform 0.2s ease; }
+  .marquee .np { display: block; margin: -4px 0 10px; padding: 0.35rem 0.4rem 0.45rem; background: #14110d; color: #f0b52a; border-radius: 3px; font-family: var(--font-name); font-size: 1.12rem; letter-spacing: 0.12em; text-transform: uppercase; text-align: center; line-height: 1.1; text-shadow: 0 0 10px rgba(240,181,42,0.8); }
+  .marquee img { display: block; width: 100%; height: auto; border-radius: 1px; box-shadow: 0 0 0 3px #14110d; }
+  .bulbs { position: absolute; pointer-events: none; --bulb: radial-gradient(circle, #fffbe0 0 2.5px, #ffe27a 3.5px, rgba(255,226,122,0) 6px); }
+  .bulbs::before, .bulbs::after { content: ""; position: absolute; inset: 0; background-image: var(--bulb); background-size: 14px 14px; }
+  .bulbs::before { animation: bulbA 1.4s steps(1) infinite; }
+  .bulbs::after { animation: bulbB 1.4s steps(1) infinite; }
+  .bulbs.bt, .bulbs.bb { left: 7px; right: 7px; height: 14px; }
+  .bulbs.bt::before, .bulbs.bb::before { background-repeat: repeat-x; }
+  .bulbs.bt::after, .bulbs.bb::after { background-repeat: repeat-x; background-position: 7px 0; }
+  .bulbs.bt { top: 8px; } .bulbs.bb { bottom: 8px; }
+  .bulbs.bl, .bulbs.br { top: 7px; bottom: 7px; width: 14px; }
+  .bulbs.bl::before, .bulbs.br::before { background-repeat: repeat-y; }
+  .bulbs.bl::after, .bulbs.br::after { background-repeat: repeat-y; background-position: 0 7px; }
+  .bulbs.bl { left: 8px; } .bulbs.br { right: 8px; }
+  @keyframes bulbA { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+  @keyframes bulbB { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
   .film p { font-size: clamp(1.05rem, 2vw, 1.2rem); max-width: 46ch; }
 
   /* ---------- SEE THE SHOW ---------- */
@@ -620,8 +639,12 @@
       <figure class="photo"><img src="media/band/RedemptionSevenfold_2025-Promo-Crop.jpg" alt="The band, 2025" loading="lazy"><figcaption>The band, 2025</figcaption></figure>
     </div>
     <div class="film">
-      <img src="media/strings-of-life-poster.jpg" alt="The Strings of Life poster: a tale of music, love and determination" loading="lazy">
-      <p>Look for Redemption Sevenfold in the Documentary Feature Film &ldquo;The Strings of Life&rdquo; on Major Platforms mid-Feb 2027.</p>
+      <a class="marquee" href="https://thestringsoflifemovie.com" target="_blank" rel="noopener" aria-label="The Strings of Life, now playing. Visit thestringsoflifemovie.com (opens in a new tab)">
+        <span class="bulbs bt" aria-hidden="true"></span><span class="bulbs bb" aria-hidden="true"></span><span class="bulbs bl" aria-hidden="true"></span><span class="bulbs br" aria-hidden="true"></span>
+        <span class="np">Now Playing</span>
+        <img src="media/strings-of-life-poster.jpg" alt="The Strings of Life poster: a tale of music, love and determination" width="694" height="1000" loading="lazy">
+      </a>
+      <p>Watch Redemption Sevenfold in the feature documentary about our guitarist St. Paul on Prime Video premiering Feb 19th 2027.</p>
     </div>
   </div>
 </section>
