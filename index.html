@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Redemption Sevenfold | All-ages reggae band for parks and festivals</title>
+<meta name="description" content="Redemption Sevenfold is an all-ages reggae concert band for parks, festivals and city events. 5 to 8 pieces, insured. Please contact us for current rates and availability.">
+<meta property="og:title" content="Redemption Sevenfold | Authentic Live Reggae Music">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://redemptionsevenfold.band/">
+<meta property="og:image" content="https://redemptionsevenfold.band/media/band/RedemptionSevenfold_2025-Promo-Crop.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:description" content="All-ages reggae concert band. 5 to 8 pieces. Insured. Check your date.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Yellowtail&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #17140f;
+    --ink-soft: #221d16;
+    --paper: #ece2c8;
+    --paper-dim: #d8cba3;
+    --gold: #f4b700;
+    --red: #d62839;
+    --red-lt: #e8636f;
+    --green: #2f8f3f;
+    --green-lt: #6fbf73;
+    --line: rgba(236, 226, 200, 0.16);
+    --font-display: 'Anton', sans-serif;
+    --font-script: 'Yellowtail', cursive;
+    --font-body: 'Fraunces', serif;
+    --font-mono: 'Space Mono', monospace;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--ink);
+    color: var(--paper);
+    font-family: var(--font-body);
+    line-height: 1.55;
+    overflow-x: hidden;
+    padding-bottom: 4.6rem;
+  }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  [id] { scroll-margin-top: 4.5rem; }
+
+  .grain {
+    position: fixed; inset: 0; pointer-events: none; opacity: 0.05; z-index: 999;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  .stripe { position: fixed; top: 0; left: 0; right: 0; height: 4px; z-index: 101; display: flex; }
+  .stripe i { flex: 1; }
+  .stripe i:nth-child(1) { background: var(--green); }
+  .stripe i:nth-child(2) { background: var(--gold); }
+  .stripe i:nth-child(3) { background: var(--red); }
+
+  .wrap { max-width: 1100px; margin: 0 auto; }
+
+  /* ---------- BUTTONS ---------- */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem;
+    font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700;
+    letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none;
+    padding: 0.9rem 1.4rem; border-radius: 2px; border: 1px solid transparent;
+    cursor: pointer; transition: transform 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-primary { background: var(--gold); color: var(--ink); }
+  .btn-ghost { background: transparent; color: var(--paper); border-color: var(--paper-dim); }
+  .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+
+  /* ---------- NAV ---------- */
+  nav {
+    position: fixed; top: 4px; left: 0; right: 0; z-index: 100;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 0.8rem 1.25rem;
+    background: linear-gradient(to bottom, rgba(23,20,15,0.95), rgba(23,20,15,0));
+  }
+  .wordmark { font-family: var(--font-script); font-size: 1.8rem; line-height: 1; text-decoration: none; }
+  .wordmark span { color: var(--gold); }
+  nav .btn { display: none; padding: 0.6rem 1rem; font-size: 0.68rem; }
+  .navlinks { display: none; }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    position: relative; min-height: 100svh; overflow: hidden;
+    display: flex; flex-direction: column; justify-content: flex-end;
+    padding: 7rem 1.25rem 6.5rem;
+    background:
+      radial-gradient(ellipse at 25% 15%, rgba(214,40,57,0.32), transparent 55%),
+      radial-gradient(ellipse at 80% 80%, rgba(47,143,63,0.28), transparent 50%),
+      linear-gradient(160deg, #1c1712, #0e0c09 70%);
+    background-size: 140% 140%, 140% 140%, 100% 100%;
+    animation: drift 24s ease-in-out infinite alternate;
+  }
+  @keyframes drift {
+    from { background-position: 0% 0%, 100% 100%, 0 0; }
+    to { background-position: 100% 30%, 0% 70%, 0 0; }
+  }
+  .reel { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.4; z-index: 0; }
+  .hero::after {
+    content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+    background: linear-gradient(to top, rgba(23,20,15,0.92) 8%, rgba(23,20,15,0.25) 60%, rgba(23,20,15,0.55));
+  }
+  .hero-inner { position: relative; z-index: 2; max-width: 1100px; width: 100%; margin: 0 auto; }
+
+  .eyebrow {
+    font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 1rem; display: flex; align-items: center; gap: 0.6rem;
+  }
+  .eyebrow::before {
+    content: ""; width: 26px; height: 2px; flex: none;
+    background: linear-gradient(90deg, var(--green), var(--gold), var(--red));
+  }
+
+  .hero h1 {
+    font-family: var(--font-display); font-weight: 400; text-transform: uppercase;
+    font-size: clamp(3.6rem, 15vw, 9rem); line-height: 0.9; letter-spacing: -0.01em;
+  }
+  .hero h1 em { font-style: normal; color: var(--red); -webkit-text-stroke: 1.5px var(--gold); }
+  .hero .band-name {
+    display: block; font-family: var(--font-script); font-size: clamp(2.2rem, 9vw, 4.6rem);
+    color: var(--gold); line-height: 1.1; margin-top: 0.4rem;
+  }
+  .hero-pitch { margin-top: 1.4rem; max-width: 52ch; font-size: 1.08rem; color: var(--paper); }
+  .hero-pitch strong { font-weight: 600; color: var(--gold); }
+
+  .chips { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.5rem; }
+  .chips li {
+    font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.06em; text-transform: uppercase;
+    border: 1px solid var(--line); background: rgba(23,20,15,0.6); padding: 0.4rem 0.75rem; border-radius: 40px;
+  }
+
+  .hero-actions { margin-top: 1.8rem; display: flex; flex-wrap: wrap; gap: 0.8rem; }
+
+  /* ---------- SECTIONS ---------- */
+  section { padding: 4.5rem 1.25rem; position: relative; }
+  .alt { background: var(--ink-soft); }
+
+  .section-head {
+    display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 1rem;
+    border-bottom: 1px solid var(--line); padding-bottom: 1.1rem; margin-bottom: 2.4rem;
+  }
+  .section-tag {
+    font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--gold); display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.3rem;
+  }
+  .section-tag::before {
+    content: ""; width: 9px; height: 9px; border-radius: 50%;
+    background: conic-gradient(var(--green) 0 33%, var(--gold) 33% 66%, var(--red) 66% 100%);
+    box-shadow: 0 0 0 2px rgba(236,226,200,0.15);
+  }
+  .section-head h2 {
+    font-family: var(--font-display); font-weight: 400; text-transform: uppercase;
+    font-size: clamp(1.9rem, 6vw, 3rem); line-height: 1; letter-spacing: -0.005em;
+  }
+  .section-note { font-size: 0.95rem; color: var(--paper-dim); max-width: 44ch; }
+
+  /* ---------- AT A GLANCE ---------- */
+  .glance { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+  .fact {
+    padding: 1.2rem 1.25rem 1.3rem; background: rgba(236,226,200,0.04);
+    border: 1px solid var(--line); border-left: 3px solid var(--accent, var(--gold)); border-radius: 2px;
+  }
+  .fact:nth-child(3n+1) { --accent: var(--green); --accent-text: var(--green-lt); }
+  .fact:nth-child(3n+2) { --accent: var(--gold); --accent-text: var(--gold); }
+  .fact:nth-child(3n+3) { --accent: var(--red); --accent-text: var(--red-lt); }
+  .fact h3 {
+    font-family: var(--font-mono); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--accent-text, var(--gold)); margin-bottom: 0.5rem;
+  }
+  .fact p { font-size: 0.98rem; color: var(--paper); }
+  .fact .big { font-family: var(--font-display); font-size: 1.9rem; line-height: 1.05; letter-spacing: 0.01em; display: block; margin-bottom: 0.2rem; }
+
+  /* ---------- VIDEOS ---------- */
+  .vids { display: grid; gap: 1.1rem; grid-template-columns: 1fr; }
+  .vid {
+    position: relative; display: flex; align-items: flex-end; aspect-ratio: 16/10; overflow: hidden;
+    border: 1px solid var(--line); border-radius: 3px; text-decoration: none;
+  }
+  .vid:nth-child(1) { background: linear-gradient(145deg, #3a2a1e, #17140f 75%); }
+  .vid:nth-child(2) { background: linear-gradient(145deg, #2d3524, #17140f 75%); }
+  .vid:nth-child(3) { background: linear-gradient(145deg, #401f18, #17140f 75%); }
+  .vid-body { position: relative; z-index: 2; width: 100%; padding: 1.1rem; background: linear-gradient(to top, rgba(0,0,0,0.7), transparent); }
+  .vid-tag { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.3rem; }
+  .vid:nth-child(2) .vid-tag { color: var(--green-lt); }
+  .vid:nth-child(3) .vid-tag { color: var(--red-lt); }
+  .vid-title { font-family: var(--font-display); font-size: 1.25rem; text-transform: uppercase; }
+  .vid-play {
+    position: absolute; top: 46%; left: 50%; transform: translate(-50%, -50%); z-index: 2;
+    width: 54px; height: 54px; border: 1px solid var(--paper); border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; transition: background 0.2s ease, border-color 0.2s ease;
+  }
+  .vid-play::after { content: ""; border-top: 6px solid transparent; border-bottom: 6px solid transparent; border-left: 10px solid var(--paper); margin-left: 3px; }
+  .vid:hover .vid-play { background: var(--gold); border-color: var(--gold); }
+  .vid:hover .vid-play::after { border-left-color: var(--ink); }
+  .vid-ph {
+    position: absolute; top: 0.8rem; right: 0.8rem; z-index: 2; font-family: var(--font-mono); font-size: 0.58rem;
+    letter-spacing: 0.08em; text-transform: uppercase; color: var(--paper-dim); border: 1px dashed var(--paper-dim); padding: 0.2rem 0.5rem; border-radius: 2px;
+  }
+
+  /* ---------- THE SHOW ---------- */
+  .show-lede { font-size: 1.15rem; max-width: 60ch; color: var(--paper); margin-bottom: 2.2rem; }
+  .rep { display: grid; gap: 1.2rem; grid-template-columns: 1fr; }
+  .rep-col { border-top: 3px solid var(--accent, var(--gold)); padding-top: 1rem; }
+  .rep-col:nth-child(1) { --accent: var(--green); --accent-text: var(--green-lt); }
+  .rep-col:nth-child(2) { --accent: var(--gold); --accent-text: var(--gold); }
+  .rep-col:nth-child(3) { --accent: var(--red); --accent-text: var(--red-lt); }
+  .rep-col h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.5rem; text-transform: uppercase; margin-bottom: 0.4rem; }
+  .rep-col .who { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent-text); margin-bottom: 0.5rem; }
+  .rep-col p { font-size: 0.98rem; color: var(--paper-dim); }
+
+  /* ---------- TRACK RECORD ---------- */
+  .record { display: grid; gap: 1.4rem; grid-template-columns: 1fr; margin-bottom: 2.4rem; }
+  .record-item { border-left: 3px solid var(--accent, var(--gold)); padding-left: 1.1rem; }
+  .record-item:nth-child(1) { --accent: var(--green); }
+  .record-item:nth-child(2) { --accent: var(--gold); }
+  .record-item:nth-child(3) { --accent: var(--red); }
+  .record-item h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.6rem; text-transform: uppercase; line-height: 1.1; margin-bottom: 0.4rem; }
+  .record-item p { color: var(--paper-dim); font-size: 0.98rem; }
+
+  .photos { display: grid; gap: 0.8rem; grid-template-columns: repeat(2, 1fr); }
+  .photo {
+    aspect-ratio: 4/3; border: 1px dashed var(--paper-dim); border-radius: 2px; display: flex; align-items: center; justify-content: center;
+    font-family: var(--font-mono); font-size: 0.65rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--paper-dim);
+    background: rgba(236,226,200,0.03);
+  }
+
+  /* ---------- PRICING ---------- */
+  .price-grid { display: grid; gap: 2.2rem; grid-template-columns: 1fr; }
+  .rate { font-family: var(--font-display); font-size: clamp(2.6rem, 9vw, 4rem); line-height: 1; text-transform: uppercase; }
+  .rate small { font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.06em; color: var(--paper-dim); text-transform: uppercase; display: block; margin-top: 0.5rem; }
+  .sizes { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.7rem; margin-top: 1.6rem; }
+  .sizes li { border: 1px solid var(--line); padding: 0.9rem 1rem; border-radius: 2px; background: rgba(236,226,200,0.04); }
+  .sizes b { display: block; font-family: var(--font-mono); font-size: 0.68rem; font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase; color: var(--paper-dim); }
+  .sizes span { font-family: var(--font-display); font-size: 1.5rem; color: var(--gold); }
+  .terms { list-style: none; border-top: 1px solid var(--line); }
+  .terms li { display: flex; flex-direction: column; gap: 0.25rem; padding: 0.95rem 0; border-bottom: 1px solid var(--line); }
+  .terms b { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+  .terms span { font-size: 0.98rem; color: var(--paper); }
+
+  /* ---------- PRESS KIT ---------- */
+  .kit { display: grid; gap: 0.8rem; grid-template-columns: 1fr; }
+  .kit a {
+    display: flex; justify-content: space-between; align-items: center; gap: 1rem; text-decoration: none;
+    border: 1px solid var(--line); padding: 1rem 1.2rem; border-radius: 2px; background: rgba(236,226,200,0.04);
+    transition: border-color 0.2s ease;
+  }
+  .kit a:hover { border-color: var(--gold); }
+  .kit .name { font-family: var(--font-display); font-size: 1.2rem; text-transform: uppercase; }
+  .kit .meta { font-family: var(--font-mono); font-size: 0.65rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--paper-dim); text-align: right; }
+
+  /* ---------- SINCE 1981 ---------- */
+  .story { display: grid; gap: 1.6rem; grid-template-columns: 1fr; margin-bottom: 2.2rem; }
+  .story p { font-size: 1.05rem; color: var(--paper-dim); max-width: 58ch; margin-bottom: 1rem; }
+  .story .pull { font-family: var(--font-script); font-size: clamp(2rem, 7vw, 3.2rem); color: var(--gold); line-height: 1.1; }
+  .archive-strip { display: flex; gap: 1rem; overflow-x: auto; padding: 1rem 0.4rem 1.4rem; scrollbar-width: thin; }
+  .archive-strip::-webkit-scrollbar { height: 6px; }
+  .archive-strip::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 4px; }
+  .flyer {
+    flex: 0 0 170px; aspect-ratio: 3/4; background: var(--paper); color: var(--ink); position: relative; border-radius: 2px;
+    display: flex; align-items: flex-end; padding: 0.9rem; filter: sepia(0.15) contrast(1.02);
+    transform: rotate(var(--r, 0deg)); box-shadow: 0 10px 24px rgba(0,0,0,0.35);
+  }
+  .flyer:nth-child(odd) { --r: -1.6deg; }
+  .flyer:nth-child(even) { --r: 1.4deg; }
+  .flyer::before {
+    content: ""; position: absolute; top: -10px; left: 50%; width: 46px; height: 18px;
+    transform: translateX(-50%) rotate(-3deg); background: var(--tape, var(--gold)); opacity: 0.85; box-shadow: 0 3px 6px rgba(0,0,0,0.25);
+  }
+  .flyer:nth-child(3n+1) { --tape: var(--green); }
+  .flyer:nth-child(3n+2) { --tape: var(--gold); }
+  .flyer:nth-child(3n+3) { --tape: var(--red); }
+  .flyer-year { font-family: var(--font-display); font-size: 1.3rem; }
+  .flyer-cap { font-family: var(--font-mono); font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.06em; margin-top: 0.2rem; }
+
+
+  .vid { cursor: pointer; background-size: cover; background-position: center; border: 1px solid var(--line); }
+  .vid::before { content: ""; position: absolute; inset: 0; background: rgba(0,0,0,0.25); z-index: 1; transition: background 0.2s ease; }
+  .vid:hover::before { background: rgba(0,0,0,0.05); }
+  .vid-ph { display: none; }
+  dialog.player { border: 1px solid var(--gold); background: #000; padding: 0; width: min(960px, 94vw); border-radius: 3px; }
+  dialog.player::backdrop { background: rgba(0,0,0,0.85); }
+  dialog.player video { display: block; width: 100%; max-height: 80vh; background: #000; }
+  .player-bar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.6rem 0.9rem; font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--paper); background: var(--ink); }
+  .player-bar a, .player-bar button { color: var(--gold); background: none; border: 0; font: inherit; letter-spacing: inherit; text-transform: inherit; cursor: pointer; text-decoration: underline; }
+  .photo { padding: 0; border: 0; position: relative; overflow: hidden; background: #000; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .photo figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 1.2rem 0.7rem 0.55rem; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--paper); }
+  .flyer { padding: 0; align-items: stretch; flex-basis: 190px; overflow: visible; }
+  .flyer img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 2px; }
+  .flyer-label { position: absolute; left: 0; right: 0; bottom: 0; padding: 1.6rem 0.6rem 0.5rem; background: linear-gradient(to top, rgba(0,0,0,0.85), transparent); color: var(--paper); border-radius: 0 0 2px 2px; }
+  .flyer-label .flyer-year { font-size: 1.15rem; color: var(--gold); }
+
+  /* ---------- BOOKING FORM ---------- */
+  .book-grid { display: grid; gap: 2.4rem; grid-template-columns: 1fr; }
+  .book-copy p { color: var(--paper-dim); max-width: 44ch; margin-bottom: 1.2rem; }
+  .direct { list-style: none; border-top: 1px solid var(--line); margin-top: 1.6rem; }
+  .direct li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.85rem 0; border-bottom: 1px solid var(--line); font-family: var(--font-mono); font-size: 0.78rem; }
+  .direct li span:first-child { color: var(--paper-dim); text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.68rem; }
+  .direct a { color: var(--gold); word-break: break-all; text-align: right; }
+
+  form { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+  .field { display: flex; flex-direction: column; gap: 0.4rem; }
+  .field label { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--paper-dim); }
+  .field input, .field select, .field textarea {
+    font: inherit; font-size: 1rem; color: var(--paper); background: rgba(236,226,200,0.06);
+    border: 1px solid var(--line); border-radius: 2px; padding: 0.8rem 0.9rem; width: 100%;
+  }
+  .field select option { color: #17140f; }
+  .field textarea { min-height: 110px; resize: vertical; }
+  .field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid var(--gold); outline-offset: 1px; border-color: transparent; }
+  .form-note { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.04em; color: var(--paper-dim); }
+
+  /* ---------- FOOTER + STICKY BAR ---------- */
+  footer {
+    padding: 2.4rem 1.25rem; border-top: 1px solid var(--line); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.8rem;
+    font-family: var(--font-mono); font-size: 0.68rem; color: var(--paper-dim); letter-spacing: 0.05em; text-transform: uppercase;
+  }
+  .cta-bar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 100; display: flex; gap: 0.6rem;
+    padding: 0.7rem 1rem calc(0.7rem + env(safe-area-inset-bottom)); background: rgba(23,20,15,0.94); border-top: 1px solid var(--line);
+  }
+  .cta-bar .btn { flex: 1; padding: 0.85rem 0.6rem; }
+  .cta-bar .btn-primary { flex: 2; }
+
+  /* ---------- LARGER SCREENS ---------- */
+  @media (min-width: 640px) {
+    .glance { grid-template-columns: repeat(2, 1fr); }
+    .vids { grid-template-columns: repeat(3, 1fr); }
+    .rep { grid-template-columns: repeat(3, 1fr); gap: 1.6rem; }
+    .record { grid-template-columns: repeat(3, 1fr); gap: 1.6rem; }
+    .photos { grid-template-columns: repeat(4, 1fr); }
+    .kit { grid-template-columns: repeat(2, 1fr); }
+    .sizes { grid-template-columns: repeat(4, 1fr); }
+    form { grid-template-columns: 1fr 1fr; }
+    .field.full { grid-column: 1 / -1; }
+  }
+  @media (min-width: 860px) {
+    body { padding-bottom: 0; }
+    .cta-bar { display: none; }
+    section { padding: 6.5rem 2.5rem; }
+    nav { padding: 1.1rem 2.5rem; }
+    nav .btn { display: inline-flex; }
+    .navlinks { display: flex; gap: 2rem; font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; }
+    .navlinks a { text-decoration: none; opacity: 0.75; transition: opacity 0.2s ease; }
+    .navlinks a:hover { opacity: 1; }
+    .hero { padding: 8rem 2.5rem 4.5rem; }
+    .hero-pitch { font-size: 1.15rem; }
+    footer { padding: 2.4rem 2.5rem; }
+    .price-grid { grid-template-columns: 1fr 1fr; gap: 4rem; }
+    .book-grid { grid-template-columns: 0.85fr 1.15fr; gap: 4rem; }
+    .story { grid-template-columns: 0.8fr 1.2fr; gap: 3rem; align-items: start; }
+    .terms li { flex-direction: row; justify-content: space-between; gap: 2rem; }
+    .terms span { text-align: right; max-width: 34ch; }
+  }
+  @media (min-width: 1000px) {
+    .glance { grid-template-columns: repeat(4, 1fr); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .hero { animation: none; }
+    .btn, .btn:hover { transition: none; transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="stripe"><i></i><i></i><i></i></div>
+
+<nav>
+  <a class="wordmark" href="#top">Redemption <span>Sevenfold</span></a>
+  <div class="navlinks">
+    <a href="#glance">At a glance</a>
+    <a href="#watch">Watch</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#kit">Press kit</a>
+  </div>
+  <a class="btn btn-primary" href="#book">Check your date</a>
+</nav>
+
+<header class="hero" id="top">
+  <!-- Hero loop: media/reel-hero.mp4 (muted, small). Full reel with sound plays from the Watch section. -->
+  <video class="reel" id="reel" autoplay muted loop playsinline preload="metadata" poster="media/reel-poster.jpg" aria-hidden="true">
+    <source src="media/reel-hero.mp4" type="video/mp4">
+  </video>
+  <div class="hero-inner">
+    <div class="eyebrow">All-ages reggae · Parks, festivals and city events</div>
+    <h1>Dance For <em>Jah</em><span class="band-name">Redemption Sevenfold</span></h1>
+    <p class="hero-pitch">A 5 to 8 piece reggae band that keeps a whole park happy. Marley and Dennis Brown classics, reggae remakes of the Beatles and the Stones, and original songs. <strong>Family friendly. Insured. Professional and flexible.</strong></p>
+    <ul class="chips">
+      <li>All ages</li>
+      <li>5 to 8 piece band</li>
+      <li>30 to 90 minute sets</li>
+      <li>COI available</li>
+      <li>Together since 1981</li>
+    </ul>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#book">Check your date</a>
+      <a class="btn btn-ghost" href="#watch">Watch the reel</a>
+    </div>
+  </div>
+</header>
+
+<section id="glance">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="section-tag">Booking at a glance</div>
+        <h2>The questions you were about to ask</h2>
+      </div>
+      <p class="section-note">Everything a program manager needs to say yes, in one place.</p>
+    </div>
+    <div class="glance">
+      <div class="fact"><h3>Audience</h3><p><span class="big">All ages</span>Family friendly. People dance, or sit and listen. Both work.</p></div>
+      <div class="fact"><h3>Band size</h3><p><span class="big">5 to 8 players</span>Plus 1 or 2 crew, depending on the event.</p></div>
+      <div class="fact"><h3>Set length</h3><p><span class="big">30 to 90 min</span>Multiple sets available for longer shows.</p></div>
+      <div class="fact"><h3>Sound</h3><p><span class="big">PA on request</span>Added fee. Stage plot and tech rider ready to send.</p></div>
+      <div class="fact"><h3>Insurance</h3><p><span class="big">COI ready</span>Coverage through our insurance partner. Certificate on request.</p></div>
+      <div class="fact"><h3>Rates</h3><p><span class="big">Let's talk</span>Please contact us for current rates and availability.</p></div>
+      <div class="fact"><h3>Payment</h3><p><span class="big">50% holds it</span>Balance at the show. Net 30 or other terms on request.</p></div>
+      <div class="fact"><h3>Travel</h3><p><span class="big">CA and beyond</span>California, Las Vegas, Arizona and more. Ask about your area.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="watch">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="section-tag">Watch</div>
+        <h2>See the show</h2>
+      </div>
+      <p class="section-note">Start with the reel.</p>
+    </div>
+    <div class="vids">
+      <a class="vid" href="media/v/reel-90s.mp4" data-vid="reel" data-title="The reel" style="background-image:url('media/v/reel-poster.jpg')">
+        <span class="vid-play"></span>
+        <div class="vid-body"><div class="vid-tag">84 seconds</div><div class="vid-title">The reel</div></div>
+      </a>
+      <a class="vid" href="media/v/live-set.mp4" data-vid="live" data-title="On stage at Harrah's" style="background-image:url('media/v/live-set.jpg')">
+        <span class="vid-play"></span>
+        <div class="vid-body"><div class="vid-tag">Live</div><div class="vid-title">On stage at Harrah's</div></div>
+      </a>
+      <a class="vid" href="media/v/journey-on.mp4" data-vid="journey" data-title="Journey On" style="background-image:url('media/v/journey-on.jpg')">
+        <span class="vid-play"></span>
+        <div class="vid-body"><div class="vid-tag">Music video</div><div class="vid-title">Journey On</div></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="show">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="section-tag">The show</div>
+        <h2>Something for the whole lawn</h2>
+      </div>
+    </div>
+    <p class="show-lede">A concert-style set with a real feel for the room. Some songs get people dancing. Some just get them listening. Everyone has a good time.</p>
+    <div class="rep">
+      <div class="rep-col">
+        <h3>Reggae classics</h3>
+        <div class="who">Marley · Dennis Brown · Jimmy Cliff</div>
+        <p>The songs people already know and love, played with the right feel.</p>
+      </div>
+      <div class="rep-col">
+        <h3>Reggae remakes</h3>
+        <div class="who">Beatles · Rolling Stones · Maze · Dylan</div>
+        <p>Familiar pop and rock favorites turned into reggae. Easy entry for anyone new to the genre.</p>
+      </div>
+      <div class="rep-col">
+        <h3>Originals</h3>
+        <div class="who">Dance For Jah · Journey To Survival</div>
+        <p>Skilled, versatile players with good feel and great energy.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="record">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="section-tag">Track record</div>
+        <h2>Where we have played</h2>
+      </div>
+    </div>
+    <div class="record">
+      <div class="record-item"><h3>African Marketplace</h3><p>The massive festival.</p></div>
+      <div class="record-item"><h3>Bob Marley Day</h3><p>Long Beach Arena.</p></div>
+      <div class="record-item"><h3>Olympic Velodrome</h3><p>Reggae Jam 4 &amp; 5 with Augustus Pablo and Burning Spear.</p></div>
+      <div class="record-item"><h3>Public park events</h3><p>San Diego to LA to Oakland.</p></div>
+    </div>
+    <div class="photos" aria-label="Event photos">
+      <figure class="photo"><img src="media/live/PathFestival2008.jpg" alt="Path Festival, 2008" loading="lazy"><figcaption>Path Festival, 2008</figcaption></figure>
+      <figure class="photo"><img src="media/live/RedemptionLive-ElRey-2010.jpg" alt="El Rey Theatre, 2010" loading="lazy"><figcaption>El Rey Theatre, 2010</figcaption></figure>
+      <figure class="photo"><img src="media/live/LiveAfricanMarket-1996.jpg" alt="African Marketplace, 1996" loading="lazy"><figcaption>African Marketplace, 1996</figcaption></figure>
+      <figure class="photo"><img src="media/band/RedemptionSevenfold_2025-Promo-Crop.jpg" alt="The band, 2025" loading="lazy"><figcaption>The band, 2025</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="section-tag">Pricing and terms</div>
+        <h2>Straightforward numbers</h2>
+      </div>
+      <p class="section-note">Standard entertainment contract. Questions about your budget cycle are welcome.</p>
+    </div>
+    <div class="price-grid">
+      <div>
+        <div class="rate" style="font-size:clamp(28px,4vw,44px);line-height:1.1">Rates<small>Please contact us for current rates and availability.</small></div>
+      </div>
+      <ul class="terms">
+        <li><b>To hold your date</b><span>50% advance. Balance at the show.</span></li>
+        <li><b>Other payment terms</b><span>Net 30 and others on request.</span></li>
+        <li><b>Insurance</b><span>Certificate of insurance available.</span></li>
+        <li><b>Sound system</b><span>PA on request for an added fee.</span></li>
+        <li><b>Travel</b><span>Van charge for shows over 100 miles from LA.</span></li>
+        <li><b>Lodging</b><span>Rooms needed for shows over 200 miles from LA.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="kit">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="section-tag">Press kit</div>
+        <h2>Download and forward</h2>
+      </div>
+      <p class="section-note">Everything your team needs to approve us.</p>
+    </div>
+    <div class="kit">
+      <a href="#"><span class="name">One-sheet</span><span class="meta">PDF · coming</span></a>
+      <a href="#"><span class="name">Stage plot</span><span class="meta">PDF · coming</span></a>
+      <a href="#"><span class="name">Tech rider</span><span class="meta">PDF · coming</span></a>
+      <a href="#"><span class="name">Press photos</span><span class="meta">High res · coming</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="since">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="section-tag">Why we show up</div>
+        <h2>Together since 1981</h2>
+      </div>
+    </div>
+    <div class="story">
+      <div class="pull">Devotion, not hype.</div>
+      <div>
+        <p>This band started in 1981 and has never really stopped. We are longtime friends who play together out of devotion to the music and to each other.</p>
+        <p>Every member is active in a church community too. That faith is part of why we show up for each other and for every gig.</p>
+      </div>
+    </div>
+    <div class="archive-strip">
+      <div class="flyer"><img src="media/flyers/AfricanMarketplace-R7F_flyer.jpg" alt="African Marketplace flyer" loading="lazy"><div class="flyer-label"><div class="flyer-year">African Marketplace</div><div class="flyer-cap">Festival flyer</div></div></div>
+      <div class="flyer"><img src="media/flyers/ReggaeJamV-BurningSpear.jpg" alt="Reggae Jam V flyer" loading="lazy"><div class="flyer-label"><div class="flyer-year">Reggae Jam V</div><div class="flyer-cap">With Burning Spear</div></div></div>
+      <div class="flyer"><img src="media/flyers/Redem-WestEnd-98.jpg" alt="1998 flyer" loading="lazy"><div class="flyer-label"><div class="flyer-year">1998</div><div class="flyer-cap">Live at The West End</div></div></div>
+      <div class="flyer"><img src="media/flyers/JoeHiggs-Flyer2003.jpg" alt="2003 flyer" loading="lazy"><div class="flyer-label"><div class="flyer-year">2003</div><div class="flyer-cap">Joe Higgs Reggae Music Festival</div></div></div>
+      <div class="flyer"><img src="media/flyers/Redemption-Sevenfold_Journey-to-Survival-2005.jpg" alt="2005 flyer" loading="lazy"><div class="flyer-label"><div class="flyer-year">2005</div><div class="flyer-cap">Journey to Survival</div></div></div>
+      <div class="flyer"><img src="media/flyers/Redemption-Sevenfold_JAHMilitantChurch-2008.jpg" alt="2008 flyer" loading="lazy"><div class="flyer-label"><div class="flyer-year">2008</div><div class="flyer-cap">Jah Militant Church</div></div></div>
+      <div class="flyer"><img src="media/flyers/DubClub-2012July.jpg" alt="2012 flyer" loading="lazy"><div class="flyer-label"><div class="flyer-year">2012</div><div class="flyer-cap">Dub Club</div></div></div>
+      <div class="flyer"><img src="media/flyers/RedemptionSevenfold-DanceForJah-2014.jpg" alt="2014 flyer" loading="lazy"><div class="flyer-label"><div class="flyer-year">2014</div><div class="flyer-cap">Dance For Jah</div></div></div>
+      <div class="flyer"><img src="media/flyers/RedemptionSevenfold-TimeisatHand-2019.jpg" alt="2019 flyer" loading="lazy"><div class="flyer-label"><div class="flyer-year">2019</div><div class="flyer-cap">Time Is At Hand</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="book">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="section-tag">Availability</div>
+        <h2>Check your date</h2>
+      </div>
+    </div>
+    <div class="book-grid">
+      <div class="book-copy">
+        <p>Tell us about your event and we will reply with availability and a quote. Planning a series? Send all your dates at once.</p>
+        <ul class="direct">
+          <li><span>Email</span><a href="mailto:contact@redemptionsevenfold.band">contact@redemptionsevenfold.band</a></li>
+          <li><span>Territory</span><span>California, Las Vegas, Arizona and more</span></li>
+          <li><span>Sets</span><span>30 to 90 minutes</span></li>
+        </ul>
+      </div>
+      <form id="bookform" novalidate>
+        <div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="org">Organization</label><input id="org" name="org" type="text" autocomplete="organization" placeholder="City of ... Parks and Rec"></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="field"><label for="event">Event name</label><input id="event" name="event" type="text" placeholder="Summer Concerts in the Park"></div>
+        <div class="field"><label for="date">Event date</label><input id="date" name="date" type="date" required></div>
+        <div class="field"><label for="city">City</label><input id="city" name="city" type="text" required></div>
+        <div class="field"><label for="type">Event type</label>
+          <select id="type" name="type">
+            <option>Park concert series</option>
+            <option>Festival</option>
+            <option>City or civic event</option>
+            <option>Private or corporate</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field"><label for="sound">Sound</label>
+          <select id="sound" name="sound">
+            <option>We provide a PA and sound tech</option>
+            <option>We need the band to bring a PA</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="field"><label for="set">Set length wanted</label>
+          <select id="set" name="set">
+            <option>45 minutes</option>
+            <option>60 minutes</option>
+            <option>90 minutes</option>
+            <option>Two sets</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="field full"><label for="msg">Anything else</label><textarea id="msg" name="msg" placeholder="Budget range, stage size, load-in time, other dates in your series"></textarea></div>
+        <div class="field full">
+          <button class="btn btn-primary" type="submit">Send availability request</button>
+          <p class="form-note">This opens your email app with the details filled in.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>Redemption Sevenfold</div>
+  <div>All-ages reggae · Booking: contact@redemptionsevenfold.band</div>
+</footer>
+
+<div class="cta-bar">
+  <a class="btn btn-primary" href="#book">Check your date</a>
+  <a class="btn btn-ghost" href="mailto:contact@redemptionsevenfold.band">Email</a>
+</div>
+
+<dialog class="player" id="player">
+  <video id="playerVideo" controls playsinline preload="none"></video>
+  <div class="player-bar"><span id="playerTitle"></span><span><a id="playerYT" href="#" target="_blank" rel="noopener" hidden>Watch on YouTube</a> <button type="button" id="playerClose">Close</button></span></div>
+</dialog>
+
+<script>
+  // Hide the hero video if the file is not there yet, and respect reduced motion.
+  (function () {
+    var v = document.getElementById('reel');
+    var src = v.querySelector('source');
+    src.addEventListener('error', function () { v.style.display = 'none'; });
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); }
+  })();
+
+
+  // Video cards open in a player. When a YouTube link is added below, a "Watch on YouTube" link shows too.
+  (function () {
+    var YT = { reel: '', live: '', journey: '' };
+    var dlg = document.getElementById('player'), pv = document.getElementById('playerVideo');
+    var title = document.getElementById('playerTitle'), yt = document.getElementById('playerYT');
+    function close() { pv.pause(); pv.removeAttribute('src'); pv.load(); if (dlg.open) dlg.close(); }
+    document.querySelectorAll('.vid').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        if (!dlg.showModal) return;
+        e.preventDefault();
+        pv.src = a.getAttribute('href'); title.textContent = a.dataset.title;
+        var link = YT[a.dataset.vid]; yt.hidden = !link; if (link) yt.href = link;
+        dlg.showModal(); pv.play();
+      });
+    });
+    document.getElementById('playerClose').addEventListener('click', close);
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) close(); });
+    dlg.addEventListener('cancel', function () { pv.pause(); });
+  })();
+
+  // Build an email from the form so no server is needed.
+  document.getElementById('bookform').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = e.target;
+    var required = ['name', 'email', 'date', 'city'];
+    for (var i = 0; i < required.length; i++) {
+      var el = f.elements[required[i]];
+      if (!el.value.trim()) { el.focus(); el.reportValidity && el.setCustomValidity('Please fill this in'); el.reportValidity && el.reportValidity(); el.setCustomValidity && el.setCustomValidity(''); return; }
+    }
+    var v = function (n) { return f.elements[n].value.trim(); };
+    var subject = 'Availability request: ' + (v('event') || v('type')) + ', ' + v('date') + ', ' + v('city');
+    var body = [
+      'Name: ' + v('name'),
+      'Organization: ' + v('org'),
+      'Email: ' + v('email'),
+      'Phone: ' + v('phone'),
+      '',
+      'Event: ' + v('event'),
+      'Date: ' + v('date'),
+      'City: ' + v('city'),
+      'Type: ' + v('type'),
+      'Sound: ' + v('sound'),
+      'Set length: ' + v('set'),
+      '',
+      v('msg')
+    ].join('\n');
+    window.location.href = 'mailto:contact@redemptionsevenfold.band?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  });
+</script>
+</body>
+</html>
