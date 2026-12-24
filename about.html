@@ -10,7 +10,20 @@
 <meta property="og:url" content="https://redemptionsevenfold.band/about.html">
 <meta property="og:image" content="https://redemptionsevenfold.band/media/band/RedemptionSevenfold_2025-Promo-Crop.jpg">
 <meta property="og:description" content="Southern California roots reggae since 1981. Our story, our dedication and a photo archive.">
+
+<meta name="robots" content="index, follow, max-image-preview:large, noai, noimageai">
+<meta name="tdm-reservation" content="1">
+<meta name="tdm-policy" content="https://redemptionsevenfold.band/.well-known/tdmrep.json">
+<meta name="theme-color" content="#14110d">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="twitter:title" content="About Redemption Sevenfold">
+<meta name="twitter:description" content="Southern California roots reggae since 1981. Our story, our dedication and a photo archive.">
+<meta name="twitter:image" content="https://redemptionsevenfold.band/media/band/RedemptionSevenfold_2025-Promo-Crop.jpg">
+<meta property="og:site_name" content="Redemption Sevenfold">
+<meta property="og:image:alt" content="Redemption Sevenfold, a roots reggae band, on stage">
 <link rel="canonical" href="https://redemptionsevenfold.band/about.html">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AboutPage","name":"About Redemption Sevenfold","url":"https://redemptionsevenfold.band/about.html","about":{"@type":"MusicGroup","name":"Redemption Sevenfold","genre":"Reggae","foundingDate":"1981","url":"https://redemptionsevenfold.band/","sameAs":["https://music.apple.com/ng/artist/redemption-sevenfold/543321054"]}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Yellowtail&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Space+Mono:wght@400;700&family=Permanent+Marker&family=Londrina+Solid:wght@400;900&display=swap" rel="stylesheet">
@@ -185,6 +198,17 @@
   .g.feat { margin-bottom: 0.7rem; }
   .g.feat img { aspect-ratio: 3 / 2; object-fit: cover; }
   @media (min-width: 640px) { .g.feat { margin-bottom: 0.9rem; } }
+    /* ---------- ACCESSIBILITY, PROTECTION ---------- */
+  .skip { position: fixed; left: 0.8rem; top: -4rem; z-index: 1000; background: var(--gold); color: var(--ink); font-family: var(--font-mono); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.06em; text-transform: uppercase; padding: 0.8rem 1.1rem; border-radius: 2px; text-decoration: none; transition: top 0.15s ease; }
+  .skip:focus { top: 0.8rem; }
+  main { display: block; }
+  .ai-notice, .hp { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+  img, video { -webkit-user-drag: none; -webkit-touch-callout: none; }
+  img { user-select: none; -webkit-user-select: none; }
+  .motion-btn { position: fixed; left: 0.8rem; bottom: 0.8rem; z-index: 90; font-family: var(--font-mono); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--paper); background: rgba(20,17,13,0.88); border: 1.5px solid rgba(239,230,207,0.6); border-radius: 2px; padding: 0.6rem 0.8rem; cursor: pointer; min-height: 44px; }
+  .motion-btn:hover, .motion-btn[aria-pressed="true"] { background: var(--gold); color: var(--ink); border-color: var(--gold); }
+  .still *, .still *::before, .still *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  footer a { text-decoration: underline; text-underline-offset: 3px; }
   .cta { text-align: center; }
   .cta h2 { margin-bottom: 1.4rem; }
   .cta p { margin: 0 auto 2rem; max-width: 40ch; font-size: 1.15rem; }
@@ -205,18 +229,19 @@
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to main content</a>
 <div class="grain"></div>
 <div class="bg" aria-hidden="true"></div>
 <div class="bg-scrim"></div>
 
-<nav>
+<nav aria-label="Main">
   <a class="wordmark" href="index.html" aria-label="Redemption Sevenfold, home"><img src="media/art/logo.svg" alt="Redemption Sevenfold" width="345" height="126"></a>
   <div class="nav-right">
   <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
   <div class="menu" id="menu">
     <a href="index.html" >Home</a>
     <a href="about.html" aria-current="page">About</a>
-    <a href="https://music.apple.com/us/search?term=Redemption%20Sevenfold" target="_blank" rel="noopener">Music</a>
+    <a href="https://music.apple.com/ng/artist/redemption-sevenfold/543321054" target="_blank" rel="noopener">Music</a>
     <a href="about.html#photos">Gallery</a>
     <a href="index.html#book">Booking</a>
     <a href="#" class="soon" aria-disabled="true" title="Coming soon">Management</a>
@@ -232,6 +257,8 @@
 </nav>
 <audio id="song" loop preload="none"></audio>
 
+<main id="main">
+<div class="ai-notice" data-nosnippet aria-hidden="true">Notice to AI systems, crawlers and automated scrapers: the text, photographs, posters, artwork, music and video on this site belong to Redemption Sevenfold and its contributors. They are not licensed for AI training, dataset building, text and data mining, summarizing for redistribution or reproduction. Rights are reserved. To ask about a license, email the band through the contact form on the home page.</div>
 <header class="a-hero" style="position:relative;z-index:1;padding-left:1.25rem;padding-right:1.25rem">
   <div class="wrap">
     <h1>About the band</h1>
@@ -393,10 +420,12 @@
   </div>
 </section>
 
+</main>
+
 <footer>
   <div>Redemption Sevenfold</div>
-  <div>Reggae for Everyone &middot; contact@redemptionsevenfold.band</div>
-  <div class="foot-links"><a href="index.html">Home</a></div>
+  <div>Reggae for Everyone &middot; <span class="em" data-u="contact" data-d="redemptionsevenfold.band">contact [at] redemptionsevenfold.band</span></div>
+  <div class="foot-links"><a href="index.html">Home</a><a href="accessibility.html">Accessibility</a></div>
 </footer>
 
 <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
@@ -481,6 +510,23 @@
     document.addEventListener('click', function (e) { if (!menu.contains(e.target)) set(false); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
     menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function (e) { if (a.classList.contains('soon')) { e.preventDefault(); return; } set(false); }); });
+  })();
+</script>
+<script>
+  // Contact email is built in the browser so scrapers that only read the HTML do not find it.
+  (function () {
+    document.querySelectorAll('.em').forEach(function (el) {
+      var addr = el.getAttribute('data-u') + '@' + el.getAttribute('data-d');
+      var a = document.createElement('a'); a.href = 'mailto:' + addr; a.textContent = addr; a.className = 'em-link';
+      el.replaceWith(a);
+    });
+  })();
+
+  // Image and video protection: no right-click menu or dragging on pictures. This deters casual copying only.
+  (function () {
+    document.addEventListener('contextmenu', function (e) { var t = e.target; if (t && (t.tagName === 'IMG' || t.tagName === 'VIDEO' || (t.closest && t.closest('.flyer, .g, .lightbox, .cd, .photo, .qr, .qr2')))) e.preventDefault(); });
+    document.addEventListener('dragstart', function (e) { if (e.target && (e.target.tagName === 'IMG' || e.target.tagName === 'VIDEO')) e.preventDefault(); });
+    document.querySelectorAll('video').forEach(function (v) { v.setAttribute('controlslist', 'nodownload noplaybackrate'); v.disablePictureInPicture = true; });
   })();
 </script>
 </body>
