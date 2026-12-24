@@ -78,6 +78,7 @@
   }
   .btn:hover { transform: translateY(-2px); }
   .btn-primary { background: var(--gold); color: var(--ink); border-color: var(--gold); }
+  .aboutlink { display: inline-block; margin-left: 1.2rem; font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); text-decoration: none; border-bottom: 1.5px solid var(--gold); padding: 0.2rem 0; text-shadow: 0 1px 8px rgba(0,0,0,0.8); }
   .btn-ghost { background: rgba(14,12,9,0.35); color: var(--paper); border-color: rgba(239,230,207,0.5); }
 
   /* ---------- NAV ---------- */
@@ -91,6 +92,8 @@
   .wordmark img { display: block; height: 34px; width: auto; filter: drop-shadow(0 2px 8px rgba(0,0,0,0.55)); }
   .wordmark span { color: var(--gold); }
   .wordmark { text-shadow: 0 1px 10px rgba(0,0,0,0.75); }
+  nav .navlink { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; color: var(--paper); padding: 0.4rem 0.2rem; border-bottom: 1.5px solid var(--gold); display: none; text-shadow: 0 1px 8px rgba(0,0,0,0.7); }
+  @media (min-width: 640px) { nav .navlink { display: inline-block; } }
   nav .btn { padding: 0.6rem 0.9rem; font-size: 0.64rem; white-space: nowrap; }
   .nav-right { display: flex; align-items: center; gap: 0.8rem; margin-left: auto; }
 
@@ -427,6 +430,7 @@
 <nav>
   <a class="wordmark" href="#top" aria-label="Redemption Sevenfold, back to top"><img src="media/art/logo.svg" alt="Redemption Sevenfold" width="345" height="126"></a>
   <div class="nav-right">
+  <a class="navlink" href="about.html">About</a>
   <!-- KJAH radio: controls the same song as the CD. Hidden until media/dance-for-jah.mp3 exists. -->
   <button class="radio" id="radio" type="button" aria-label="Play KJAH, Dance For JAH" aria-pressed="false" hidden>
     <span class="radio-grille" aria-hidden="true"></span>
@@ -532,6 +536,7 @@
       <p class="b2">A shared love of roots reggae music brought this band together from Trinidad, Jamaica, Nigeria, Texas, Colorado, Belize, Dominica and more. We love to play for all people, and with our message of love, unity, joy and harmony we love to see everybody <span class="hand">Dance For JAH!</span></p>
     </div>
     <a class="btn btn-ghost" href="#book">Check your date</a>
+    <a class="aboutlink" href="about.html">Our story and photos &rarr;</a>
   </div>
 </header>
 
@@ -734,7 +739,7 @@
 
 <footer>
   <div>Redemption Sevenfold</div>
-  <div>Reggae for Everyone · contact@redemptionsevenfold.band</div>
+  <div>Reggae for Everyone · contact@redemptionsevenfold.band · <a href="about.html">About</a></div>
 </footer>
 
 

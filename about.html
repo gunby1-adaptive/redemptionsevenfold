@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About | Redemption Sevenfold</title>
+<meta name="description" content="The story of Redemption Sevenfold: southern California roots reggae since 1981, a band of many homelands, devoted to love, unity and One Love. Photo archive from 1982 to today.">
+<meta property="og:title" content="About Redemption Sevenfold">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://redemptionsevenfold.band/about.html">
+<meta property="og:image" content="https://redemptionsevenfold.band/media/band/RedemptionSevenfold_2025-Promo-Crop.jpg">
+<meta property="og:description" content="Southern California roots reggae since 1981. Our story, our dedication and a photo archive.">
+<link rel="canonical" href="https://redemptionsevenfold.band/about.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Yellowtail&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Space+Mono:wght@400;700&family=Permanent+Marker&family=Londrina+Solid:wght@400;900&display=swap" rel="stylesheet">
+<style>
+  @font-face { font-family: 'Capture It'; src: url(media/fonts/capture-it.woff2) format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+  @font-face { font-family: 'Abigaz'; src: url(media/fonts/abigaz.woff2) format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+  :root {
+    --ink: #14110d;
+    --ink-soft: #1b1712;
+    --paper: #efe6cf;
+    --paper-dim: #cfc4a6;
+    --gold: #f0b52a;
+    --line: rgba(239, 230, 207, 0.14);
+    --font-display: 'Anton', sans-serif;
+    --font-script: 'Yellowtail', cursive;
+    --font-body: 'Fraunces', serif;
+    --font-mono: 'Space Mono', monospace;
+    --font-marker: 'Permanent Marker', 'Marker Felt', cursive;
+    --font-name: 'Capture It', 'Londrina Solid', 'Anton', sans-serif;
+    --font-head: 'Abigaz', 'Fraunces', serif;
+    --cd: clamp(210px, 56vw, 300px);
+    --space: clamp(5.5rem, 12vw, 10rem);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; overflow-x: hidden; }
+  body {
+    background: var(--ink);
+    color: var(--paper);
+    font-family: var(--font-body);
+    font-weight: 400;
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  [id] { scroll-margin-top: 4.5rem; }
+  h1, h2, h3 { text-wrap: balance; }
+  p, li, figcaption { text-wrap: pretty; }
+
+  .grain {
+    position: fixed; inset: 0; pointer-events: none; opacity: 0.05; z-index: 999;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  .wrap { max-width: 1020px; margin: 0 auto; }
+
+  /* ---------- BUTTONS ---------- */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    font-family: var(--font-mono); font-size: 0.74rem; font-weight: 700;
+    letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none;
+    padding: 0.95rem 1.5rem; border-radius: 2px; border: 1px solid transparent;
+    cursor: pointer; transition: transform 0.2s ease, background 0.2s ease;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-primary { background: var(--gold); color: var(--ink); border-color: var(--gold); }
+  .btn-ghost { background: rgba(14,12,9,0.35); color: var(--paper); border-color: rgba(239,230,207,0.5); }
+
+  /* ---------- NAV ---------- */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; justify-content: space-between; align-items: center; gap: 0.8rem;
+    padding: 1rem 1.25rem 1.6rem;
+    background: linear-gradient(to bottom, rgba(14,12,9,calc(0.3 + var(--sa, 0) * 0.66)) 55%, rgba(14,12,9,0));
+  }
+  .wordmark { display: block; line-height: 0; text-decoration: none; flex: none; }
+  .wordmark img { display: block; height: 34px; width: auto; filter: drop-shadow(0 2px 8px rgba(0,0,0,0.55)); }
+  .wordmark span { color: var(--gold); }
+  .wordmark { text-shadow: 0 1px 10px rgba(0,0,0,0.75); }
+  nav .btn { padding: 0.6rem 0.9rem; font-size: 0.64rem; white-space: nowrap; }
+  .nav-right { display: flex; align-items: center; gap: 0.8rem; margin-left: auto; }
+
+  /* KJAH radio */
+  .radio {
+    position: relative; display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.34rem 0.6rem 0.34rem 0.55rem;
+    background: #1d1810; color: var(--paper); border: 1.5px solid rgba(239,230,207,0.6); border-radius: 9px;
+    cursor: pointer; box-shadow: 0 3px 0 rgba(0,0,0,0.45); font: inherit;
+  }
+  .radio[hidden] { display: none; }
+  .radio::before { content: ""; position: absolute; top: -13px; right: 18px; width: 1.5px; height: 15px; background: var(--paper); transform: rotate(16deg); transform-origin: bottom; border-radius: 1px; }
+  .radio-grille { width: 14px; height: 16px; background: repeating-linear-gradient(90deg, rgba(239,230,207,0.7) 0 1.5px, transparent 1.5px 4px); border-radius: 2px; }
+  .radio-dial { position: relative; background: #efe6cf; color: #14110d; border-radius: 3px; padding: 0.1rem 0.5rem 0.2rem; font-family: var(--font-marker); font-size: 1rem; line-height: 1.1; letter-spacing: 0.06em; overflow: hidden; }
+  .radio-dial::after { content: ""; position: absolute; left: 14%; bottom: 0; width: 2px; height: 5px; background: #d62839; transition: left 0.9s ease; }
+  .radio.on .radio-dial::after { left: 78%; }
+  .radio-knob { width: 27px; height: 27px; border-radius: 50%; border: 1.5px solid var(--paper); display: flex; align-items: center; justify-content: center; flex: none; }
+  .radio-icon { width: 0; height: 0; border-top: 5px solid transparent; border-bottom: 5px solid transparent; border-left: 8px solid var(--paper); margin-left: 2px; }
+  .radio.on .radio-icon { border: 0; width: 9px; height: 10px; margin: 0; border-left: 3px solid var(--paper); border-right: 3px solid var(--paper); }
+  .radio-eq { display: none; align-items: flex-end; gap: 2px; height: 14px; }
+  .radio.on .radio-eq { display: flex; }
+  .radio-eq i { width: 3px; background: var(--gold); animation: eq 0.9s ease-in-out infinite alternate; transform-origin: bottom; }
+  .radio-eq i:nth-child(1) { height: 5px; animation-delay: -0.2s; }
+  .radio-eq i:nth-child(2) { height: 11px; animation-delay: -0.5s; }
+  .radio-eq i:nth-child(3) { height: 7px; animation-delay: -0.8s; }
+  @keyframes eq { from { transform: scaleY(0.35); } to { transform: scaleY(1.25); } }
+
+  /* ---------- SECTIONS ---------- */
+  section, footer, .hero { position: relative; z-index: 1; padding: var(--space) 1.25rem; }
+  .solid { background: var(--ink); }
+  .alt { background: var(--ink-soft); }
+
+  h2.title {
+    font-family: var(--font-head); font-weight: 400; letter-spacing: 0;
+    font-size: clamp(1.55rem, 6.4vw, 3.5rem); line-height: 1.68; margin-bottom: clamp(2.2rem, 5vw, 3.6rem);
+  }
+  .lede { font-size: clamp(1.1rem, 2.2vw, 1.3rem); color: var(--paper); max-width: 52ch; }
+
+  footer { background: var(--ink); padding-top: 2.4rem; padding-bottom: 2.4rem; border-top: 1px solid var(--line); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.8rem; font-family: var(--font-mono); font-size: 0.66rem; color: var(--paper-dim); letter-spacing: 0.05em; text-transform: uppercase; }
+  /* ---------- POSTER LIGHTBOX ---------- */
+  .lightbox { border: 0; padding: 0; background: transparent; max-width: 100vw; max-height: 100vh; width: 100vw; height: 100dvh; color: var(--paper); }
+  .lightbox::backdrop { background: rgba(8,6,4,0.92); }
+  .lightbox[open] { display: flex; align-items: center; justify-content: center; }
+  .lightbox figure { margin: 0; max-width: min(94vw, 1100px); max-height: 92dvh; display: flex; flex-direction: column; align-items: center; gap: 0.7rem; }
+  .lightbox img { max-width: 100%; max-height: calc(92dvh - 3rem); width: auto; height: auto; box-shadow: 0 18px 60px rgba(0,0,0,0.7); background: #2a241b; }
+  .lightbox figcaption { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.04em; text-align: center; color: var(--paper-dim); max-width: 60ch; }
+  .lb-btn { position: fixed; z-index: 2; background: rgba(20,17,13,0.8); color: var(--paper); border: 1.5px solid rgba(239,230,207,0.55); border-radius: 50%; width: 46px; height: 46px; font-size: 1.5rem; line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); }
+  .lb-btn:hover, .lb-btn:focus-visible { background: var(--gold); color: #14110d; outline: none; }
+  .lb-close { top: 0.9rem; right: 0.9rem; }
+  .lb-prev { left: 0.7rem; top: 50%; transform: translateY(-50%); }
+  .lb-next { right: 0.7rem; top: 50%; transform: translateY(-50%); }
+
+  @media (max-width: 419px) {
+    nav { gap: 0.4rem; padding-inline: 0.8rem; }
+    .wordmark img { height: 28px; }
+    .nav-right { gap: 0.45rem; }
+    .radio { gap: 0.35rem; padding: 0.3rem 0.45rem; }
+    .radio-grille { display: none; }
+    nav .btn { padding: 0.55rem 0.6rem; font-size: 0.6rem; letter-spacing: 0.05em; }
+  }
+
+  .hand { font-family: var(--font-marker); color: var(--gold); font-size: 1.04em; line-height: 1.4; }
+  nav .navlink { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; color: var(--paper); padding: 0.4rem 0.2rem; border-bottom: 1.5px solid var(--gold); display: none; }
+  @media (min-width: 640px) { nav .navlink { display: inline-block; } }
+  .bg { position: fixed; inset: 0; z-index: -2; background: #0e0c09 url(media/reel-poster.jpg) center / cover; }
+  .bg-scrim { position: fixed; inset: 0; z-index: -1; background: rgba(14,12,9,0.78); }
+  .a-hero { padding-top: clamp(8rem, 18vw, 12rem); padding-bottom: clamp(3rem, 7vw, 5rem); }
+  .a-hero h1 { font-family: var(--font-head); font-weight: 400; font-size: clamp(2.1rem, 9vw, 5.6rem); line-height: 1.6; text-wrap: balance; }
+  .a-hero .sub { font-family: var(--font-script); color: var(--gold); font-size: clamp(1.7rem, 5vw, 2.6rem); line-height: 1.3; margin: 0.4rem 0 1.6rem; }
+  .a-hero .lede { max-width: 46ch; }
+  .story { display: grid; gap: clamp(2.6rem, 6vw, 4rem); }
+  .chap h2 { font-family: var(--font-head); font-weight: 400; font-size: clamp(1.4rem, 5vw, 2.6rem); line-height: 1.7; margin-bottom: 1rem; text-wrap: balance; }
+  .chap p { font-size: clamp(1.04rem, 1.9vw, 1.18rem); max-width: 60ch; color: var(--paper); }
+  .chap p + p { margin-top: 1.1rem; }
+  .chap .mono { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.5rem; display: block; }
+  .stats { display: grid; gap: 1.2rem 2rem; grid-template-columns: repeat(2, 1fr); margin-top: clamp(2.6rem, 6vw, 4rem); }
+  .stat { border-top: 1px solid var(--line); padding-top: 0.9rem; }
+  .stat b { display: block; font-family: var(--font-head); font-weight: 400; font-size: clamp(1.5rem, 4vw, 2.2rem); line-height: 1.6; color: var(--gold); }
+  .stat span { font-size: 0.98rem; color: var(--paper-dim); }
+  .homes { list-style: none; display: flex; flex-wrap: wrap; gap: 0.3rem 1.5rem; margin-top: 1.4rem; }
+  .homes li { font-family: var(--font-marker); font-size: clamp(1.05rem, 2.4vw, 1.35rem); line-height: 1.5; }
+  .homes li::before { content: ""; display: inline-block; width: 0.42em; height: 0.42em; border-radius: 50%; background: var(--gold); margin-right: 0.55em; vertical-align: 0.12em; }
+  .gal-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1rem; margin-bottom: clamp(2rem, 4vw, 3rem); }
+  .gal-head h2 { margin-bottom: 0; }
+  .gal-head p { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--paper-dim); }
+  .gallery { columns: 2; column-gap: 0.7rem; }
+  .g { display: block; width: 100%; padding: 0; margin: 0 0 0.7rem; border: 0; background: #2a241b; cursor: zoom-in; break-inside: avoid; overflow: hidden; position: relative; }
+  .g img { display: block; width: 100%; height: auto; transition: transform 0.35s ease, filter 0.35s ease; filter: saturate(0.95); }
+  .g:hover img, .g:focus-visible img { transform: scale(1.04); filter: saturate(1.1); }
+  .cta { text-align: center; }
+  .cta h2 { margin-bottom: 1.4rem; }
+  .cta p { margin: 0 auto 2rem; max-width: 40ch; font-size: 1.15rem; }
+  .foot-links a { margin-left: 1.2rem; }
+  @media (min-width: 640px) { .gallery { columns: 3; column-gap: 0.9rem; } .g { margin-bottom: 0.9rem; } .stats { grid-template-columns: repeat(4, 1fr); } }
+  @media (min-width: 1000px) { .gallery { columns: 4; } .chap { display: grid; grid-template-columns: 0.8fr 1.4fr; gap: 3rem; align-items: start; } }
+  @media (min-width: 860px) { nav { padding: 1.2rem 2.5rem 1.8rem; } section, footer { padding-left: 2.5rem; padding-right: 2.5rem; } }
+  @media (min-width: 640px) { .wordmark img { height: 48px; } }
+  @media (max-width: 419px) {
+    nav { gap: 0.4rem; padding-inline: 0.8rem; }
+    .wordmark img { height: 28px; }
+    .nav-right { gap: 0.45rem; }
+    .radio { gap: 0.35rem; padding: 0.3rem 0.45rem; }
+    .radio-grille { display: none; }
+    nav .btn { padding: 0.55rem 0.6rem; font-size: 0.6rem; letter-spacing: 0.05em; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .radio-eq i, .g img { animation: none; transition: none; } }
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<div class="bg" aria-hidden="true"></div>
+<div class="bg-scrim"></div>
+
+<nav>
+  <a class="wordmark" href="index.html" aria-label="Redemption Sevenfold, home"><img src="media/art/logo.svg" alt="Redemption Sevenfold" width="345" height="126"></a>
+  <div class="nav-right">
+    <a class="navlink" href="index.html">Home</a>
+    <button class="radio" id="radio" type="button" aria-label="Play KJAH, Dance For JAH" aria-pressed="false" hidden>
+      <span class="radio-grille" aria-hidden="true"></span>
+      <span class="radio-dial" aria-hidden="true">KJAH</span>
+      <span class="radio-eq" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="radio-knob" aria-hidden="true"><i class="radio-icon"></i></span>
+    </button>
+    <a class="btn btn-primary" href="index.html#book">Reach out</a>
+  </div>
+</nav>
+<audio id="song" loop preload="none"></audio>
+
+<header class="a-hero" style="position:relative;z-index:1;padding-left:1.25rem;padding-right:1.25rem">
+  <div class="wrap">
+    <h1>About the band</h1>
+    <p class="sub">Reggae for Everyone</p>
+    <p class="lede">Since 1981 we have played roots reggae for southern California and beyond. This is who we are, where we come from and what we stand for.</p>
+  </div>
+</header>
+
+<section class="solid" id="story">
+  <div class="wrap story">
+    <div class="chap">
+      <h2>How it started</h2>
+      <div>
+        <p>Redemption Sevenfold began in 1981, built on a shared love of roots reggae. The band took shape in southern California and has been a mainstay of the roots reggae scene there ever since.</p>
+        <p>The photos below begin in 1982 and follow the band through four decades of stages, studios and festivals. Along the way we have played alongside Stevie Wonder, Burning Spear, Joe Higgs and The Wailers.</p>
+      </div>
+    </div>
+    <div class="chap">
+      <h2>Many homelands, one band</h2>
+      <div>
+        <p>Redemption sings with the voice of his Caribbean heritage, and the band around him brings a world of its own. Our members come from Trinidad, Jamaica, Nigeria, Texas, Colorado, Belize, Dominica and more. That mix of cultures shapes the songs we play.</p>
+        <ul class="homes" aria-label="Where our members come from"><li>Trinidad</li><li>Jamaica</li><li>Nigeria</li><li>Texas</li><li>Colorado</li><li>Belize</li><li>Dominica</li></ul>
+      </div>
+    </div>
+    <div class="chap">
+      <h2>What we do</h2>
+      <div>
+        <p>We play live, and we play for everyone. Festivals, parks, concerts, clubs and special events all get the same thing from us: a concert-style set with a real feel for the room. Some songs get people dancing. Some just get them listening. Every show is built to bring a crowd together.</p>
+        <p>Our stages have included the African Marketplace, Bob Marley Day at Long Beach Arena, the Olympic Velodrome and public park events from San Diego to LA to Oakland, along with some of the best Dance, Rock and Reggae clubs in California.</p>
+      </div>
+    </div>
+    <div class="chap">
+      <h2>Our dedication</h2>
+      <div>
+        <p>Redemption doesn&rsquo;t just sing to entertain. The songs deliver inspiring visions, and the band stands behind a message of love, unity, joy and harmony. We support peace and the spirit of One Love, and we love to play for all people.</p>
+        <p>That is why the shows feel the way they do. We bring top ranking musicianship and a conscious party, and we want everybody to <span class="hand">Dance For JAH!</span></p>
+      </div>
+    </div>
+    <div class="stats" aria-label="The band at a glance">
+      <div class="stat"><b>1981</b><span>The year we began</span></div>
+      <div class="stat"><b>40+ years</b><span>On southern California stages</span></div>
+      <div class="stat"><b>5 to 10</b><span>Players on stage</span></div>
+      <div class="stat"><b>7 and more</b><span>Places our members call home</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="photos">
+  <div class="wrap" style="max-width:1280px">
+    <div class="gal-head">
+      <h2 class="title">Photo archive</h2>
+      <p>94 photos, 1982 to today. Tap any photo to enlarge.</p>
+    </div>
+    <div class="gallery" id="gallery">
+      <button class="g" type="button" data-full="media/gallery/g096.jpg" data-cap="The first band" aria-label="Enlarge photo: The first band"><img src="media/gallery/t/g096.jpg" width="560" height="459" alt="Redemption Sevenfold, The first band" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g001.jpg" data-cap="1984" aria-label="Enlarge photo: 1984"><img src="media/gallery/t/g001.jpg" width="560" height="406" alt="Redemption Sevenfold, 1984" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g002.jpg" data-cap="1982" aria-label="Enlarge photo: 1982"><img src="media/gallery/t/g002.jpg" width="560" height="446" alt="Redemption Sevenfold, 1982" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g003.jpg" data-cap="1982" aria-label="Enlarge photo: 1982"><img src="media/gallery/t/g003.jpg" width="560" height="428" alt="Redemption Sevenfold, 1982" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g004.jpg" data-cap="1983" aria-label="Enlarge photo: 1983"><img src="media/gallery/t/g004.jpg" width="560" height="346" alt="Redemption Sevenfold, 1983" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g005.jpg" data-cap="48th Street, 1984" aria-label="Enlarge photo: 48th Street, 1984"><img src="media/gallery/t/g005.jpg" width="560" height="384" alt="Redemption Sevenfold, 48th Street, 1984" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g006.jpg" data-cap="1985" aria-label="Enlarge photo: 1985"><img src="media/gallery/t/g006.jpg" width="560" height="498" alt="Redemption Sevenfold, 1985" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g007.jpg" data-cap="1985" aria-label="Enlarge photo: 1985"><img src="media/gallery/t/g007.jpg" width="560" height="360" alt="Redemption Sevenfold, 1985" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g008.jpg" data-cap="1986" aria-label="Enlarge photo: 1986"><img src="media/gallery/t/g008.jpg" width="560" height="388" alt="Redemption Sevenfold, 1986" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g009.jpg" data-cap="Kingston, 1986" aria-label="Enlarge photo: Kingston, 1986"><img src="media/gallery/t/g009.jpg" width="560" height="376" alt="Redemption Sevenfold, Kingston, 1986" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g010.jpg" data-cap="Kingston" aria-label="Enlarge photo: Kingston"><img src="media/gallery/t/g010.jpg" width="560" height="384" alt="Redemption Sevenfold, Kingston" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g011.jpg" data-cap="Music Machine, 1986" aria-label="Enlarge photo: Music Machine, 1986"><img src="media/gallery/t/g011.jpg" width="560" height="383" alt="Redemption Sevenfold, Music Machine, 1986" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g012.jpg" data-cap="1987" aria-label="Enlarge photo: 1987"><img src="media/gallery/t/g012.jpg" width="560" height="399" alt="Redemption Sevenfold, 1987" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g013.jpg" data-cap="Paramount, 1988" aria-label="Enlarge photo: Paramount, 1988"><img src="media/gallery/t/g013.jpg" width="560" height="404" alt="Redemption Sevenfold, Paramount, 1988" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g014.jpg" data-cap="Music Machine, 1990" aria-label="Enlarge photo: Music Machine, 1990"><img src="media/gallery/t/g014.jpg" width="377" height="560" alt="Redemption Sevenfold, Music Machine, 1990" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g015.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g015.jpg" width="560" height="391" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g016.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g016.jpg" width="541" height="560" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g017.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g017.jpg" width="560" height="389" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g018.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g018.jpg" width="560" height="384" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g019.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g019.jpg" width="420" height="560" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g020.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g020.jpg" width="560" height="444" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g021.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g021.jpg" width="560" height="384" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g022.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g022.jpg" width="560" height="367" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g023.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g023.jpg" width="560" height="378" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g024.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g024.jpg" width="560" height="380" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g025.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g025.jpg" width="560" height="373" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g026.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g026.jpg" width="560" height="381" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g027.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g027.jpg" width="560" height="364" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g028.jpg" data-cap="El Rey Theatre, 1996" aria-label="Enlarge photo: El Rey Theatre, 1996"><img src="media/gallery/t/g028.jpg" width="373" height="560" alt="Redemption Sevenfold, El Rey Theatre, 1996" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g029.jpg" data-cap="African Marketplace, 1996" aria-label="Enlarge photo: African Marketplace, 1996"><img src="media/gallery/t/g029.jpg" width="537" height="453" alt="Redemption Sevenfold, African Marketplace, 1996" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g030.jpg" data-cap="1999" aria-label="Enlarge photo: 1999"><img src="media/gallery/t/g030.jpg" width="560" height="359" alt="Redemption Sevenfold, 1999" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g031.jpg" data-cap="1999" aria-label="Enlarge photo: 1999"><img src="media/gallery/t/g031.jpg" width="560" height="470" alt="Redemption Sevenfold, 1999" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g032.jpg" data-cap="2002" aria-label="Enlarge photo: 2002"><img src="media/gallery/t/g032.jpg" width="560" height="397" alt="Redemption Sevenfold, 2002" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g033.jpg" data-cap="Path Festival, 2008" aria-label="Enlarge photo: Path Festival, 2008"><img src="media/gallery/t/g033.jpg" width="560" height="374" alt="Redemption Sevenfold, Path Festival, 2008" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g034.jpg" data-cap="Path Festival, 2008" aria-label="Enlarge photo: Path Festival, 2008"><img src="media/gallery/t/g034.jpg" width="560" height="371" alt="Redemption Sevenfold, Path Festival, 2008" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g035.jpg" data-cap="Path Festival, 2008" aria-label="Enlarge photo: Path Festival, 2008"><img src="media/gallery/t/g035.jpg" width="560" height="375" alt="Redemption Sevenfold, Path Festival, 2008" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g036.jpg" data-cap="2009" aria-label="Enlarge photo: 2009"><img src="media/gallery/t/g036.jpg" width="373" height="560" alt="Redemption Sevenfold, 2009" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g037.jpg" data-cap="2009" aria-label="Enlarge photo: 2009"><img src="media/gallery/t/g037.jpg" width="373" height="560" alt="Redemption Sevenfold, 2009" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g038.jpg" data-cap="2009" aria-label="Enlarge photo: 2009"><img src="media/gallery/t/g038.jpg" width="373" height="560" alt="Redemption Sevenfold, 2009" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g039.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g039.jpg" width="560" height="373" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g040.jpg" data-cap="2009" aria-label="Enlarge photo: 2009"><img src="media/gallery/t/g040.jpg" width="560" height="420" alt="Redemption Sevenfold, 2009" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g041.jpg" data-cap="2009" aria-label="Enlarge photo: 2009"><img src="media/gallery/t/g041.jpg" width="560" height="374" alt="Redemption Sevenfold, 2009" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g042.jpg" data-cap="El Rey Theatre, 2010" aria-label="Enlarge photo: El Rey Theatre, 2010"><img src="media/gallery/t/g042.jpg" width="560" height="373" alt="Redemption Sevenfold, El Rey Theatre, 2010" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g043.jpg" data-cap="2011" aria-label="Enlarge photo: 2011"><img src="media/gallery/t/g043.jpg" width="373" height="560" alt="Redemption Sevenfold, 2011" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g044.jpg" data-cap="2013" aria-label="Enlarge photo: 2013"><img src="media/gallery/t/g044.jpg" width="560" height="373" alt="Redemption Sevenfold, 2013" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g045.jpg" data-cap="2013" aria-label="Enlarge photo: 2013"><img src="media/gallery/t/g045.jpg" width="420" height="560" alt="Redemption Sevenfold, 2013" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g046.jpg" data-cap="2014" aria-label="Enlarge photo: 2014"><img src="media/gallery/t/g046.jpg" width="560" height="420" alt="Redemption Sevenfold, 2014" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g047.jpg" data-cap="2015" aria-label="Enlarge photo: 2015"><img src="media/gallery/t/g047.jpg" width="560" height="293" alt="Redemption Sevenfold, 2015" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g048.jpg" data-cap="2018" aria-label="Enlarge photo: 2018"><img src="media/gallery/t/g048.jpg" width="560" height="373" alt="Redemption Sevenfold, 2018" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g051.jpg" data-cap="2020" aria-label="Enlarge photo: 2020"><img src="media/gallery/t/g051.jpg" width="560" height="315" alt="Redemption Sevenfold, 2020" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g052.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g052.jpg" width="475" height="560" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g053.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g053.jpg" width="560" height="373" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g054.jpg" data-cap="2000" aria-label="Enlarge photo: 2000"><img src="media/gallery/t/g054.jpg" width="560" height="373" alt="Redemption Sevenfold, 2000" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g055.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g055.jpg" width="560" height="373" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g056.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g056.jpg" width="560" height="373" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g057.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g057.jpg" width="560" height="373" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g058.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g058.jpg" width="560" height="373" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g059.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g059.jpg" width="373" height="560" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g060.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g060.jpg" width="373" height="560" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g061.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g061.jpg" width="560" height="420" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g062.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g062.jpg" width="420" height="560" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g063.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g063.jpg" width="374" height="560" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g064.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g064.jpg" width="420" height="560" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g065.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g065.jpg" width="362" height="432" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g066.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g066.jpg" width="560" height="420" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g067.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g067.jpg" width="560" height="373" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g068.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g068.jpg" width="560" height="373" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g069.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g069.jpg" width="560" height="420" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g070.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g070.jpg" width="560" height="420" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g071.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g071.jpg" width="560" height="315" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g072.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g072.jpg" width="560" height="420" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g073.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g073.jpg" width="560" height="420" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g074.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g074.jpg" width="420" height="560" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g075.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g075.jpg" width="560" height="420" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g076.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g076.jpg" width="560" height="315" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g077.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g077.jpg" width="420" height="560" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g078.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g078.jpg" width="560" height="420" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g079.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g079.jpg" width="560" height="420" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g080.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g080.jpg" width="560" height="560" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g081.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g081.jpg" width="373" height="560" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g082.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g082.jpg" width="560" height="420" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g083.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g083.jpg" width="560" height="420" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g084.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g084.jpg" width="560" height="420" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g085.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g085.jpg" width="560" height="427" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g086.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g086.jpg" width="560" height="367" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g087.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g087.jpg" width="560" height="391" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g088.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g088.jpg" width="420" height="560" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g089.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g089.jpg" width="560" height="373" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g090.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g090.jpg" width="560" height="420" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g091.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g091.jpg" width="420" height="560" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g092.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g092.jpg" width="420" height="560" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g093.jpg" data-cap="House of Blues" aria-label="Enlarge photo: House of Blues"><img src="media/gallery/t/g093.jpg" width="560" height="420" alt="Redemption Sevenfold, House of Blues" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g094.jpg" data-cap="The Roxy" aria-label="Enlarge photo: The Roxy"><img src="media/gallery/t/g094.jpg" width="418" height="560" alt="Redemption Sevenfold, The Roxy" loading="lazy" decoding="async"></button>
+      <button class="g" type="button" data-full="media/gallery/g095.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g095.jpg" width="560" height="438" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
+    </div>
+  </div>
+</section>
+
+<section class="solid cta">
+  <div class="wrap">
+    <h2 class="title">Let&rsquo;s talk about your date</h2>
+    <p>Tell us about your event and we will get back to you about availability.</p>
+    <a class="btn btn-primary" href="index.html#book">Check your date</a>
+  </div>
+</section>
+
+<footer>
+  <div>Redemption Sevenfold</div>
+  <div>Reggae for Everyone &middot; contact@redemptionsevenfold.band</div>
+  <div class="foot-links"><a href="index.html">Home</a></div>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+  <button class="lb-btn lb-close" type="button" aria-label="Close">&times;</button>
+  <button class="lb-btn lb-prev" type="button" aria-label="Previous photo">&lsaquo;</button>
+  <button class="lb-btn lb-next" type="button" aria-label="Next photo">&rsaquo;</button>
+  <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+</dialog>
+
+<script>
+  // KJAH radio: plays the same song as the home page. Starts only when the visitor taps it.
+  (function () {
+    var SRC = 'media/dance-for-jah.mp3', radio = document.getElementById('radio'), au = document.getElementById('song');
+    function sync() {
+      var on = !au.paused;
+      radio.classList.toggle('on', on); radio.setAttribute('aria-pressed', on ? 'true' : 'false');
+      radio.setAttribute('aria-label', (on ? 'Pause' : 'Play') + ' KJAH, Dance For JAH');
+    }
+    au.addEventListener('play', sync); au.addEventListener('pause', sync);
+    radio.addEventListener('click', function () { if (au.paused) { au.play().catch(function () {}); } else { au.pause(); } });
+    fetch(SRC, { method: 'HEAD' }).then(function (r) { if (!r.ok) throw 0; au.src = SRC; radio.hidden = false; }).catch(function () {});
+  })();
+
+  // Photo viewer.
+  (function () {
+    var dlg = document.getElementById('lightbox'); if (!dlg || !dlg.showModal) return;
+    var img = document.getElementById('lb-img'), cap = document.getElementById('lb-cap');
+    var shots = Array.prototype.slice.call(document.querySelectorAll('#gallery .g')), cur = 0;
+    function show(i) {
+      cur = (i + shots.length) % shots.length;
+      var b = shots[cur];
+      img.src = b.getAttribute('data-full'); img.alt = b.querySelector('img').alt;
+      var c = b.getAttribute('data-cap');
+      cap.textContent = (c ? c + '  ·  ' : '') + (cur + 1) + ' of ' + shots.length;
+    }
+    function open(i) { show(i); if (!dlg.open) dlg.showModal(); }
+    shots.forEach(function (b, i) { b.addEventListener('click', function () { open(i); }); });
+    dlg.querySelector('.lb-close').addEventListener('click', function () { dlg.close(); });
+    dlg.querySelector('.lb-prev').addEventListener('click', function () { show(cur - 1); });
+    dlg.querySelector('.lb-next').addEventListener('click', function () { show(cur + 1); });
+    dlg.addEventListener('click', function (e) { if (e.target === dlg || e.target.tagName === 'FIGURE') dlg.close(); });
+    dlg.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') show(cur - 1); else if (e.key === 'ArrowRight') show(cur + 1); });
+    dlg.addEventListener('close', function () { img.removeAttribute('src'); });
+    var x0 = null;
+    dlg.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+    dlg.addEventListener('touchend', function (e) { if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1)); });
+  })();
+
+  // No orphaned words: tie the last two words of every text block together.
+  (function () {
+    function tie(el) {
+      var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), last = null, n;
+      while ((n = w.nextNode())) { if (n.nodeValue.trim()) last = n; }
+      if (!last) return;
+      var raw = last.nodeValue, t = raw.replace(/\s+$/, ''), i = t.lastIndexOf(' ');
+      if (i > 0) { last.nodeValue = t.slice(0, i) + '\u00a0' + t.slice(i + 1) + raw.slice(t.length); }
+    }
+    document.querySelectorAll('p, .stat span, .tagline').forEach(tie);
+    var heads = document.querySelectorAll('h1, h2, .stat b');
+    heads.forEach(tie);
+    function overflows(el) {
+      var r = document.createRange(); r.selectNodeContents(el);
+      return r.getBoundingClientRect().right > el.getBoundingClientRect().right + 0.5;
+    }
+    function fit() {
+      heads.forEach(function (el) {
+        el.style.fontSize = '';
+        var base = parseFloat(getComputedStyle(el).fontSize), k = 1;
+        while (overflows(el) && k > 0.62) { k -= 0.04; el.style.fontSize = (base * k).toFixed(2) + 'px'; }
+      });
+    }
+    var timer;
+    window.addEventListener('resize', function () { clearTimeout(timer); timer = setTimeout(fit, 150); });
+    if (document.fonts && document.fonts.ready) { document.fonts.ready.then(fit); } else { fit(); }
+  })();
+</script>
+</body>
+</html>
