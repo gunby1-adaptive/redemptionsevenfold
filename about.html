@@ -169,6 +169,9 @@
   .g { display: block; width: 100%; padding: 0; margin: 0 0 0.7rem; border: 0; background: #2a241b; cursor: zoom-in; break-inside: avoid; overflow: hidden; position: relative; }
   .g img { display: block; width: 100%; height: auto; transition: transform 0.35s ease, filter 0.35s ease; filter: saturate(0.95); }
   .g:hover img, .g:focus-visible img { transform: scale(1.04); filter: saturate(1.1); }
+  .g.feat { margin-bottom: 0.7rem; }
+  .g.feat img { aspect-ratio: 3 / 2; object-fit: cover; }
+  @media (min-width: 640px) { .g.feat { margin-bottom: 0.9rem; } }
   .cta { text-align: center; }
   .cta h2 { margin-bottom: 1.4rem; }
   .cta p { margin: 0 auto 2rem; max-width: 40ch; font-size: 1.15rem; }
@@ -261,6 +264,9 @@
       <h2 class="title">Photo archive</h2>
       <p>93 photos, 1982 to today. Tap any photo to enlarge.</p>
     </div>
+    <div id="gallery-wrap">
+      <button class="g feat" type="button" data-full="media/gallery/g054.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/g054.jpg" width="560" height="373" alt="Redemption Sevenfold outside at night"  decoding="async"></button>
+    </div>
     <div class="gallery" id="gallery">
       <button class="g" type="button" data-full="media/gallery/g096.jpg" data-cap="The first band" aria-label="Enlarge photo: The first band"><img src="media/gallery/t/g096.jpg" width="560" height="459" alt="Redemption Sevenfold, The first band" loading="lazy" decoding="async"></button>
       <button class="g" type="button" data-full="media/gallery/g001.jpg" data-cap="1984" aria-label="Enlarge photo: 1984"><img src="media/gallery/t/g001.jpg" width="560" height="406" alt="Redemption Sevenfold, 1984" loading="lazy" decoding="async"></button>
@@ -313,7 +319,6 @@
       <button class="g" type="button" data-full="media/gallery/g051.jpg" data-cap="2020" aria-label="Enlarge photo: 2020"><img src="media/gallery/t/g051.jpg" width="560" height="315" alt="Redemption Sevenfold, 2020" loading="lazy" decoding="async"></button>
       <button class="g" type="button" data-full="media/gallery/g052.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g052.jpg" width="475" height="560" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
       <button class="g" type="button" data-full="media/gallery/g053.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g053.jpg" width="560" height="373" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
-      <button class="g" type="button" data-full="media/gallery/g054.jpg" data-cap="2000" aria-label="Enlarge photo: 2000"><img src="media/gallery/t/g054.jpg" width="560" height="373" alt="Redemption Sevenfold, 2000" loading="lazy" decoding="async"></button>
       <button class="g" type="button" data-full="media/gallery/g055.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g055.jpg" width="560" height="373" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
       <button class="g" type="button" data-full="media/gallery/g056.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g056.jpg" width="560" height="373" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
       <button class="g" type="button" data-full="media/gallery/g057.jpg" data-cap="" aria-label="Enlarge photo"><img src="media/gallery/t/g057.jpg" width="560" height="373" alt="Redemption Sevenfold photo" loading="lazy" decoding="async"></button>
@@ -398,7 +403,7 @@
   (function () {
     var dlg = document.getElementById('lightbox'); if (!dlg || !dlg.showModal) return;
     var img = document.getElementById('lb-img'), cap = document.getElementById('lb-cap');
-    var shots = Array.prototype.slice.call(document.querySelectorAll('#gallery .g')), cur = 0;
+    var shots = Array.prototype.slice.call(document.querySelectorAll('#gallery-wrap .g, #gallery .g')), cur = 0;
     function show(i) {
       cur = (i + shots.length) % shots.length;
       var b = shots[cur];
