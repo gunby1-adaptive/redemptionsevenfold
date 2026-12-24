@@ -30,7 +30,7 @@
     --font-marker: 'Permanent Marker', 'Marker Felt', cursive;
     --font-name: 'Londrina Solid', 'Anton', sans-serif;
     --font-head: 'Abigaz', 'Fraunces', serif;
-    --cd: clamp(150px, 40vw, 230px);
+    --cd: clamp(210px, 56vw, 300px);
     --space: clamp(5.5rem, 12vw, 10rem);
   }
 
@@ -89,7 +89,8 @@
   .wordmark { display: none; font-family: var(--font-script); font-size: 1.55rem; line-height: 1; text-decoration: none; white-space: nowrap; }
   .wordmark span { color: var(--gold); }
   .wordmark { text-shadow: 0 1px 10px rgba(0,0,0,0.75); }
-  nav .btn { padding: 0.6rem 0.9rem; font-size: 0.64rem; white-space: nowrap; margin-left: auto; }
+  nav .btn { padding: 0.6rem 0.9rem; font-size: 0.64rem; white-space: nowrap; }
+  .nav-right { display: flex; align-items: center; gap: 0.8rem; margin-left: auto; }
 
   /* KJAH radio */
   .radio {
@@ -199,7 +200,7 @@
   .player-bar a, .player-bar button { color: var(--gold); background: none; border: 0; font: inherit; letter-spacing: inherit; text-transform: inherit; cursor: pointer; text-decoration: underline; }
 
   /* ---------- TOGETHER SINCE (ink-line fence) ---------- */
-  .fence { overflow: hidden; padding-top: 14rem; padding-bottom: calc(5.5rem + 4rem); }
+  .fence { overflow: hidden; padding-top: 14rem; padding-bottom: calc(5.5rem + 8.5rem); }
   .fence > * { position: relative; z-index: 2; }
   .fence .art { position: absolute; z-index: 0; pointer-events: none; }
   .fence .fence-top { top: 5.5rem; left: 0; right: 0; height: 44px; background: url(media/art/fence-top.svg) repeat-x 0 0 / 528px 44px; }
@@ -213,8 +214,8 @@
   .devotion { display: grid; gap: 1.2rem; grid-template-columns: 1fr; margin-bottom: clamp(3rem, 7vw, 5rem); }
   .devotion h3 { font-family: var(--font-head); font-style: normal; font-weight: 400; font-size: clamp(1.4rem, 5.4vw, 2.4rem); line-height: 1.2; color: var(--gold); }
   .devotion p { font-size: 1.08rem; color: var(--paper); max-width: 56ch; }
-  .board { display: grid; gap: 2.6rem 1.4rem; grid-template-columns: repeat(2, 1fr); padding: 1.4rem 0.4rem 0; }
-  .flyer { position: relative; aspect-ratio: 3/4; transform: rotate(var(--r, 0deg)) translateY(var(--y, 0)); box-shadow: 0 10px 22px rgba(0,0,0,0.55), 0 1px 0 rgba(0,0,0,0.5); background: #2a241b; filter: sepia(0.1) contrast(1.02); }
+  .board { display: flex; flex-wrap: wrap; justify-content: center; gap: 2.8rem 1.6rem; padding: 1.4rem 0.4rem 0; max-width: calc(5 * 176px + 4 * 1.6rem + 1rem); margin-inline: auto; }
+  .flyer { position: relative; width: min(176px, calc(50% - 0.8rem)); aspect-ratio: 3/4; transform: rotate(var(--r, 0deg)) translateY(var(--y, 0)); box-shadow: 0 10px 22px rgba(0,0,0,0.55), 0 1px 0 rgba(0,0,0,0.5); background: #2a241b; filter: sepia(0.1) contrast(1.02); }
   .flyer img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .flyer:nth-child(9n+1) { --r: -3deg; --y: 4px; }
   .flyer:nth-child(9n+2) { --r: 2.2deg; --y: -6px; }
@@ -315,11 +316,12 @@
   /* ---------- THE CD (rides in the hero, scrolls away with the text, keeps playing) ---------- */
   .cd {
     position: absolute; top: calc(50svh - var(--cd) / 2); right: calc(var(--cd) / -2); width: var(--cd); height: var(--cd);
-    z-index: 90; padding: 0; border: 0; background: none; cursor: pointer;
+    z-index: 0; padding: 0; border: 0; background: none; cursor: pointer;
     border-radius: 50%; -webkit-tap-highlight-color: transparent;
     filter: drop-shadow(0 16px 34px rgba(0,0,0,0.6));
   }
   .cd[hidden] { display: none; }
+  .hero .wrap > * { position: relative; z-index: 1; }
   .cd-disc { display: block; width: 100%; height: 100%; animation: spin 32s linear infinite; animation-play-state: paused; }
   .cd.on .cd-disc { animation-play-state: running; }
   @keyframes spin { to { transform: rotate(360deg); } }
@@ -337,10 +339,7 @@
 
   /* ---------- LARGER SCREENS ---------- */
   @media (min-width: 640px) {
-    nav { display: grid; grid-template-columns: 1fr auto 1fr; }
-    .wordmark { display: inline; justify-self: start; }
-    nav .btn { justify-self: end; grid-column: 3; }
-    .radio { grid-column: 2; }
+    .wordmark { display: inline; }
     .record { grid-template-columns: repeat(2, 1fr); }
     .photos { grid-template-columns: repeat(4, 1fr); }
     .vids { grid-template-columns: repeat(3, 1fr); }
@@ -350,7 +349,6 @@
     form { grid-template-columns: 1fr 1fr; }
     .field.full { grid-column: 1 / -1; }
     .devotion { grid-template-columns: 0.9fr 1.1fr; gap: 3rem; align-items: start; }
-    .board { grid-template-columns: repeat(3, 1fr); gap: 3rem 1.8rem; }
     .name .b { margin-left: 3vw; }
     .tagline { margin-left: 12vw; }
     .places { margin-left: 3vw; }
@@ -369,8 +367,8 @@
     .glance { grid-template-columns: repeat(3, 1fr); }
     .book-grid { grid-template-columns: 0.85fr 1.15fr; gap: 4rem; }
   }
-  @media (min-width: 1000px) {
-    .board { grid-template-columns: repeat(5, 1fr); gap: 3.2rem 1.6rem; }
+  @media (max-width: 1099px) {
+    .board { max-width: calc(3 * 176px + 2 * 1.6rem + 1rem); }
   }
   @media (min-width: 1500px) {
     .hero { padding-right: 2.5rem; }
@@ -397,6 +395,7 @@
 
 <nav>
   <a class="wordmark" href="#top">Redemption <span>Sevenfold</span></a>
+  <div class="nav-right">
   <!-- KJAH radio: controls the same song as the CD. Hidden until media/dance-for-jah.mp3 exists. -->
   <button class="radio" id="radio" type="button" aria-label="Play KJAH, Dance For JAH" aria-pressed="false" hidden>
     <span class="radio-grille" aria-hidden="true"></span>
@@ -405,6 +404,7 @@
     <span class="radio-knob" aria-hidden="true"><i class="radio-icon"></i></span>
   </button>
   <a class="btn btn-primary" href="#book">Reach out</a>
+  </div>
 </nav>
 
 <header class="hero" id="top">
@@ -554,34 +554,6 @@
   <div class="art rail r1"></div>
   <div class="art rail r2"></div>
   <div class="art ground"></div>
-  <div class="art parrot p1" style="--top:1.2rem;--w:118px;--dur:34s;--delay:-6s;--x:18%" aria-hidden="true">
-    <svg viewBox="0 0 200 150" fill="#1b1712" stroke="#efe6cf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-      <g class="wing-f"><path d="M104 74 L 122 118 L 106 112 L 100 130 L 86 108 L 74 120 L 78 84 Z"/><path d="M98 96 l6 8 l6 -8 M88 104 l6 8 l6 -8" fill="none" stroke-width="2"/></g>
-      <path d="M72 90 L 22 134 L 36 142 L 44 130 L 50 148 L 62 128 L 76 140 L 88 104 Z"/>
-      <path d="M62 112 l8 6 l-2 -10 M44 128 l8 4" fill="none" stroke-width="2"/>
-      <path d="M112 46 C 84 48 64 74 70 98 C 90 110 118 100 126 70 C 128 58 122 48 112 46 Z"/>
-      <path d="M78 82 l8 -8 l8 8 l8 -8 l8 8 l8 -8 M76 94 l8 -8 l8 8 l8 -8 l8 8" fill="none" stroke-width="2.2"/>
-      <path d="M114 48 C 112 28 132 22 144 32 C 150 38 148 48 142 54 C 134 60 120 60 114 48 Z"/>
-      <path d="M118 30 l-5 -13 l9 6 l3 -13 l6 11 Z"/>
-      <path d="M144 34 C 164 34 170 52 156 64 C 154 56 152 50 146 46 Z"/>
-      <circle cx="131" cy="39" r="7"/><circle cx="131" cy="39" r="3" fill="#efe6cf" stroke="none"/>
-      <g class="wing-n"><path d="M104 62 L 86 12 L 76 28 L 62 8 L 54 30 L 36 16 L 42 44 L 20 40 L 38 64 L 62 72 Z"/><path d="M98 56 L 72 28 M92 62 L 56 42 M86 66 L 44 56" fill="none" stroke-width="2.2"/><circle cx="70" cy="50" r="2.4" fill="#efe6cf" stroke="none"/><circle cx="82" cy="40" r="2.4" fill="#efe6cf" stroke="none"/></g>
-    </svg>
-  </div>
-  <div class="art parrot p2" style="--top:3.4rem;--w:84px;--dur:44s;--delay:-24s;--x:66%" aria-hidden="true">
-    <svg viewBox="0 0 200 150" fill="#1b1712" stroke="#efe6cf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-      <g class="wing-f"><path d="M104 74 L 122 118 L 106 112 L 100 130 L 86 108 L 74 120 L 78 84 Z"/><path d="M98 96 l6 8 l6 -8 M88 104 l6 8 l6 -8" fill="none" stroke-width="2"/></g>
-      <path d="M72 90 L 22 134 L 36 142 L 44 130 L 50 148 L 62 128 L 76 140 L 88 104 Z"/>
-      <path d="M62 112 l8 6 l-2 -10 M44 128 l8 4" fill="none" stroke-width="2"/>
-      <path d="M112 46 C 84 48 64 74 70 98 C 90 110 118 100 126 70 C 128 58 122 48 112 46 Z"/>
-      <path d="M78 82 l8 -8 l8 8 l8 -8 l8 8 l8 -8 M76 94 l8 -8 l8 8 l8 -8 l8 8" fill="none" stroke-width="2.2"/>
-      <path d="M114 48 C 112 28 132 22 144 32 C 150 38 148 48 142 54 C 134 60 120 60 114 48 Z"/>
-      <path d="M118 30 l-5 -13 l9 6 l3 -13 l6 11 Z"/>
-      <path d="M144 34 C 164 34 170 52 156 64 C 154 56 152 50 146 46 Z"/>
-      <circle cx="131" cy="39" r="7"/><circle cx="131" cy="39" r="3" fill="#efe6cf" stroke="none"/>
-      <g class="wing-n"><path d="M104 62 L 86 12 L 76 28 L 62 8 L 54 30 L 36 16 L 42 44 L 20 40 L 38 64 L 62 72 Z"/><path d="M98 56 L 72 28 M92 62 L 56 42 M86 66 L 44 56" fill="none" stroke-width="2.2"/><circle cx="70" cy="50" r="2.4" fill="#efe6cf" stroke="none"/><circle cx="82" cy="40" r="2.4" fill="#efe6cf" stroke="none"/></g>
-    </svg>
-  </div>
   <div class="art boombox" style="--w:160px" aria-hidden="true"><img src="media/art/boombox.png" alt="" width="380" height="293"><i class="ring l"></i><i class="ring r"></i><i class="ring l2"></i><i class="ring r2"></i></div>
   <div class="art walker" style="--w:200px;--dur:28s;--delay:-4s;--x:40%" aria-hidden="true"><img src="media/art/pattern-dog.png" alt="" width="631" height="350"></div>
   <div class="art walker ltr-face" style="--w:176px;--dur:36s;--delay:-20s;--x:62%" aria-hidden="true"><img src="media/art/chameleon.png" alt="" width="605" height="349"></div>
