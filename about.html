@@ -176,14 +176,15 @@
   .a-hero h1 { font-family: var(--font-head); font-weight: 400; font-size: clamp(2.1rem, 9vw, 5.6rem); line-height: 1.6; text-wrap: balance; }
   .a-hero .sub { font-family: var(--font-script); color: var(--gold); font-size: clamp(1.7rem, 5vw, 2.6rem); line-height: 1.3; margin: 0.4rem 0 1.6rem; }
   .a-hero .lede { max-width: 46ch; }
-  .story { display: grid; gap: clamp(2.6rem, 6vw, 4rem); }
+  .story { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(2.6rem, 6vw, 4rem); }
+  .chap > div, .chap p { min-width: 0; overflow-wrap: break-word; }
   .chap h2 { font-family: var(--font-head); font-weight: 400; font-size: clamp(1.4rem, 5vw, 2.6rem); line-height: 1.7; margin-bottom: 1rem; text-wrap: balance; }
   .chap p { font-size: clamp(1.04rem, 1.9vw, 1.18rem); max-width: 60ch; color: var(--paper); }
   .chap p + p { margin-top: 1.1rem; }
   .chap .mono { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.5rem; display: block; }
-  .stats { display: grid; gap: 1.2rem 2rem; grid-template-columns: repeat(2, 1fr); margin-top: clamp(2.6rem, 6vw, 4rem); }
+  .stats { display: grid; gap: 1.2rem 2rem; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: clamp(2.6rem, 6vw, 4rem); }
   .stat { border-top: 1px solid var(--line); padding-top: 0.9rem; }
-  .stat b { display: block; font-family: var(--font-head); font-weight: 400; font-size: clamp(1.5rem, 4vw, 2.2rem); line-height: 1.6; color: var(--gold); }
+  .stat b { overflow-wrap: anywhere; display: block; font-family: var(--font-head); font-weight: 400; font-size: clamp(1.15rem, 4vw, 2.2rem); line-height: 1.6; color: var(--gold); }
   .stat span { font-size: 0.98rem; color: var(--paper-dim); }
   .homes { list-style: none; display: flex; flex-wrap: wrap; gap: 0.3rem 1.5rem; margin-top: 1.4rem; }
   .homes li { font-family: var(--font-marker); font-size: clamp(1.05rem, 2.4vw, 1.35rem); line-height: 1.5; }
@@ -213,7 +214,7 @@
   .cta h2 { margin-bottom: 1.4rem; }
   .cta p { margin: 0 auto 2rem; max-width: 40ch; font-size: 1.15rem; }
   .foot-links a { margin-left: 1.2rem; }
-  @media (min-width: 640px) { .gallery { columns: 3; column-gap: 0.9rem; } .g { margin-bottom: 0.9rem; } .stats { grid-template-columns: repeat(4, 1fr); } }
+  @media (min-width: 640px) { .gallery { columns: 3; column-gap: 0.9rem; } .g { margin-bottom: 0.9rem; } .stats { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
   @media (min-width: 1000px) { .gallery { columns: 4; } .chap { display: grid; grid-template-columns: 0.8fr 1.4fr; gap: 3rem; align-items: start; } }
   @media (min-width: 860px) { nav { padding: 1.2rem 2.5rem 1.8rem; } section, footer { padding-left: 2.5rem; padding-right: 2.5rem; } }
   @media (min-width: 640px) { .wordmark img { height: 48px; } }
