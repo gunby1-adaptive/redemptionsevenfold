@@ -134,9 +134,9 @@
     font-family: var(--font-name); font-weight: 400; text-transform: uppercase; line-height: 0.95;
     font-size: clamp(2.6rem, 11vw, 9.5rem); letter-spacing: 0.005em; text-shadow: 0 8px 34px rgba(0,0,0,0.5);
   }
-  .name span { display: block; transform-origin: left bottom; }
-  .name .a { transform: rotate(-3.2deg); }
-  .name .b { margin-left: 1.2rem; transform: rotate(1.8deg); margin-top: -0.02em; }
+  /* One unit: both words share a single tilt, left edges aligned, lines parallel. */
+  .name { transform: rotate(-3deg); transform-origin: left bottom; }
+  .name span { display: block; }
   .tagline { font-family: var(--font-script); font-size: clamp(2.2rem, 6.5vw, 3.8rem); color: var(--gold); line-height: 1.05; transform: rotate(-4deg); margin: 1.2rem 0 0 2.4rem; text-shadow: 0 4px 20px rgba(0,0,0,0.5); }
   .places {
     font-family: var(--font-marker); font-size: clamp(1rem, 2.1vw, 1.25rem); line-height: 1.35; max-width: 30ch;
@@ -382,7 +382,6 @@
     form { grid-template-columns: 1fr 1fr; }
     .field.full { grid-column: 1 / -1; }
     .devotion { grid-template-columns: 0.9fr 1.1fr; gap: 3rem; align-items: start; }
-    .name .b { margin-left: 3vw; }
     .tagline { margin-left: 12vw; }
     .places { margin-left: 3vw; }
   }
@@ -391,7 +390,6 @@
     nav { padding: 1.2rem 2.5rem 1.8rem; }
     section, footer { padding-left: 2.5rem; padding-right: 2.5rem; }
     .hero { padding-left: 2.5rem; padding-right: calc(var(--cd) / 2 + 2rem); }
-    .name .b { margin-left: 8vw; }
     .tagline { margin-left: 26vw; }
     .places { margin-left: 8vw; }
     .intro .b1 { margin-left: 2vw; }
