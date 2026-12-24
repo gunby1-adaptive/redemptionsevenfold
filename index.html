@@ -338,6 +338,7 @@
   .rep { display: grid; gap: 2.4rem; grid-template-columns: 1fr; margin-top: clamp(2.4rem, 5vw, 3.6rem); }
   .rep-col { border-top: 1px solid var(--line); padding-top: 1.1rem; }
   .rep-col h3 { font-family: var(--font-head); font-weight: 400; font-size: 1.5rem; line-height: 1.7; margin-bottom: 0.6rem; }
+  .rep-col, .fact, .record-item { min-width: 0; }
   .rep-col .who { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.7rem; line-height: 1.7; }
   .rep-col p { font-size: 1rem; color: var(--paper-dim); max-width: 34ch; }
 
@@ -439,6 +440,19 @@
   .motion-btn:hover, .motion-btn[aria-pressed="true"] { background: var(--gold); color: var(--ink); border-color: var(--gold); }
   .still *, .still *::before, .still *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   footer a { text-decoration: underline; text-underline-offset: 3px; }
+
+  /* ---------- PHONE FIXES ---------- */
+  @media (max-width: 639px) {
+    .record-item h3 { font-size: 1.05rem; line-height: 1.75; overflow-wrap: anywhere; }
+    .fact .big { font-size: 1.02rem; line-height: 1.75; overflow-wrap: anywhere; }
+    .rep-col h3 { font-size: 1.1rem; line-height: 1.75; overflow-wrap: anywhere; }
+    .rep-col .who { font-size: 0.66rem; }
+    .venues { flex-direction: column; flex-wrap: nowrap; gap: 0.3rem; }
+    .fence .art.walker { width: calc(var(--w) * 0.3); }
+    .intro { margin-right: calc(1.25rem - (var(--cd) / 2 + 1.1rem)); }
+    .intro p, .intro .b2 { max-width: none; }
+    .intro .b2 { margin-left: 0.6rem; }
+  }
 
   /* ---------- LARGER SCREENS ---------- */
   @media (min-width: 640px) {
