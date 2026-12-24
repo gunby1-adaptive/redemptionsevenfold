@@ -15,6 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Yellowtail&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Space+Mono:wght@400;700&family=Permanent+Marker&family=Londrina+Solid:wght@400;900&display=swap" rel="stylesheet">
 <style>
+  @font-face { font-family: 'Capture It'; src: url(media/fonts/capture-it.woff2) format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
   @font-face { font-family: 'Abigaz'; src: url(media/fonts/abigaz.woff2) format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
   :root {
     --ink: #14110d;
@@ -28,7 +29,7 @@
     --font-body: 'Fraunces', serif;
     --font-mono: 'Space Mono', monospace;
     --font-marker: 'Permanent Marker', 'Marker Felt', cursive;
-    --font-name: 'Londrina Solid', 'Anton', sans-serif;
+    --font-name: 'Capture It', 'Londrina Solid', 'Anton', sans-serif;
     --font-head: 'Abigaz', 'Fraunces', serif;
     --cd: clamp(210px, 56vw, 300px);
     --space: clamp(5.5rem, 12vw, 10rem);
@@ -122,15 +123,15 @@
 
   h2.title {
     font-family: var(--font-head); font-weight: 400; letter-spacing: 0;
-    font-size: clamp(1.55rem, 6.4vw, 3.5rem); line-height: 1.14; margin-bottom: clamp(2.2rem, 5vw, 3.6rem);
+    font-size: clamp(1.55rem, 6.4vw, 3.5rem); line-height: 1.68; margin-bottom: clamp(2.2rem, 5vw, 3.6rem);
   }
   .lede { font-size: clamp(1.1rem, 2.2vw, 1.3rem); color: var(--paper); max-width: 52ch; }
 
   /* ---------- HERO ---------- */
   .hero { padding-top: 64svh; padding-bottom: clamp(4rem, 9vw, 7rem); padding-right: calc(var(--cd) / 2 + 1.1rem); overflow-x: clip; }
   .name {
-    font-family: var(--font-name); font-weight: 900; text-transform: uppercase; line-height: 0.84;
-    font-size: clamp(3.3rem, 13.4vw, 12.5rem); letter-spacing: 0.005em; text-shadow: 0 8px 34px rgba(0,0,0,0.5);
+    font-family: var(--font-name); font-weight: 400; text-transform: uppercase; line-height: 0.95;
+    font-size: clamp(2.6rem, 11vw, 9.5rem); letter-spacing: 0.005em; text-shadow: 0 8px 34px rgba(0,0,0,0.5);
   }
   .name span { display: block; transform-origin: left bottom; }
   .name .a { transform: rotate(-3.2deg); }
@@ -164,7 +165,11 @@
   /* ---------- WHERE WE HAVE PLAYED ---------- */
   .record { display: grid; gap: 2.2rem 2rem; grid-template-columns: 1fr; margin-bottom: clamp(3rem, 7vw, 5rem); }
   .record-item { border-top: 1px solid var(--line); padding-top: 1.1rem; }
-  .record-item h3 { font-family: var(--font-head); font-weight: 400; font-size: 1.4rem; line-height: 1.2; margin-bottom: 0.4rem; }
+  .record-item h3 { font-family: var(--font-head); font-weight: 400; font-size: 1.4rem; line-height: 1.7; margin-bottom: 0.4rem; }
+  .venues-label { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin: 0 0 1rem; }
+  .venues { list-style: none; display: flex; flex-wrap: wrap; gap: 0.35rem 1.6rem; margin: 0 0 clamp(3rem, 7vw, 5rem); padding: 0; }
+  .venues li { font-family: var(--font-marker); font-size: clamp(1.05rem, 2.4vw, 1.4rem); line-height: 1.5; color: var(--paper); }
+  .venues li::before { content: ""; display: inline-block; width: 0.42em; height: 0.42em; border-radius: 50%; background: var(--gold); margin-right: 0.55em; vertical-align: 0.12em; }
   .record-item p { color: var(--paper-dim); font-size: 1rem; max-width: 34ch; }
   .photos { display: grid; gap: 0.9rem; grid-template-columns: repeat(2, 1fr); }
   .photo { position: relative; overflow: hidden; background: #000; aspect-ratio: 4/3; margin: 0; }
@@ -212,7 +217,7 @@
   .fence .ground { left: 0; right: 0; bottom: 0; height: 5.5rem; background: url(media/art/ground.svg) repeat-x center top / 600px 70px, linear-gradient(to bottom, transparent 26px, rgba(8,6,4,0.55) 26px); }
   .fence .wrap { z-index: 3; }
   .devotion { display: grid; gap: 1.2rem; grid-template-columns: 1fr; margin-bottom: clamp(3rem, 7vw, 5rem); }
-  .devotion h3 { font-family: var(--font-head); font-style: normal; font-weight: 400; font-size: clamp(1.4rem, 5.4vw, 2.4rem); line-height: 1.2; color: var(--gold); }
+  .devotion h3 { font-family: var(--font-head); font-style: normal; font-weight: 400; font-size: clamp(1.4rem, 5.4vw, 2.4rem); line-height: 1.7; color: var(--gold); }
   .devotion p { font-size: 1.08rem; color: var(--paper); max-width: 56ch; }
   .board { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2.8rem 1.6rem; padding: 1.4rem 0.4rem 0; max-width: calc(5 * 176px + 4 * 1.6rem + 1rem); margin-inline: auto; }
   .flyer { position: relative; width: min(176px, calc(50% - 0.8rem)); cursor: zoom-in; transform: rotate(var(--r, 0deg)) translateY(var(--y, 0)); box-shadow: 0 10px 22px rgba(0,0,0,0.55), 0 1px 0 rgba(0,0,0,0.5); background: #2a241b; filter: sepia(0.1) contrast(1.02); }
@@ -239,6 +244,7 @@
   /* the critters */
   .parrot { top: var(--top); left: 0; width: var(--w); animation: fly var(--dur) linear var(--delay) infinite; }
   .parrot svg { display: block; width: 100%; height: auto; overflow: visible; animation: bob 2.6s ease-in-out infinite alternate; }
+  .fence .art.walker { z-index: 1; }
   .walker { left: 0; bottom: calc(5.5rem - 26px - 4px); width: var(--w); animation: walk-r var(--dur) linear var(--delay) infinite; }
   .walker.ltr-face { animation-name: walk-l; }
   .walker img { display: block; width: 100%; height: auto; transform-origin: 50% 100%; animation: step 0.46s ease-in-out infinite alternate; }
@@ -268,13 +274,13 @@
   .glance { display: grid; gap: 2.2rem 2rem; grid-template-columns: 1fr; }
   .fact { border-top: 1px solid var(--line); padding-top: 1rem; }
   .fact h3 { font-family: var(--font-mono); font-size: 0.68rem; font-weight: 400; letter-spacing: 0.12em; text-transform: uppercase; color: var(--paper-dim); margin-bottom: 0.6rem; }
-  .fact .big { font-family: var(--font-head); font-weight: 400; font-size: 1.4rem; line-height: 1.2; display: block; margin-bottom: 0.4rem; }
+  .fact .big { font-family: var(--font-head); font-weight: 400; font-size: 1.4rem; line-height: 1.7; display: block; margin-bottom: 0.4rem; }
   .fact p { font-size: 1rem; color: var(--paper-dim); max-width: 34ch; }
 
   /* ---------- THE SHOW ---------- */
   .rep { display: grid; gap: 2.4rem; grid-template-columns: 1fr; margin-top: clamp(2.4rem, 5vw, 3.6rem); }
   .rep-col { border-top: 1px solid var(--line); padding-top: 1.1rem; }
-  .rep-col h3 { font-family: var(--font-head); font-weight: 400; font-size: 1.5rem; line-height: 1.2; margin-bottom: 0.6rem; }
+  .rep-col h3 { font-family: var(--font-head); font-weight: 400; font-size: 1.5rem; line-height: 1.7; margin-bottom: 0.6rem; }
   .rep-col .who { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.7rem; line-height: 1.7; }
   .rep-col p { font-size: 1rem; color: var(--paper-dim); max-width: 34ch; }
 
@@ -523,7 +529,7 @@
 
 <section id="record">
   <div class="wrap">
-    <h2 class="title">Where we have played</h2>
+    <h2 class="title">Stages we&rsquo;ve played</h2>
     <div class="record">
       <div class="record-item"><h3>African Marketplace</h3><p>The massive festival.</p></div>
       <div class="record-item"><h3>Bob Marley Day</h3><p>Long Beach Arena.</p></div>
@@ -532,6 +538,10 @@
       <div class="record-item"><h3>Concerts</h3><p>Our band has played at concerts for audiences all over the world.</p></div>
       <div class="record-item"><h3>Clubs</h3><p>We&rsquo;ve played some of the hottest Dance, Rock and Reggae clubs in California.</p></div>
     </div>
+    <p class="venues-label">Venues, festivals and campuses</p>
+    <ul class="venues">
+      <li>Long Beach Arena</li><li>Universal Amphitheatre</li><li>Exposition Park</li><li>Balboa Park</li><li>UCLA</li><li>Veterans Arena</li><li>USC</li><li>Cal State Los Angeles</li><li>UC Riverside</li><li>House of Blues</li><li>The Roxy</li><li>Recreation Park</li><li>Leimert Park</li><li>Simply Wholesome</li>
+    </ul>
     <div class="photos" aria-label="Event photos">
       <figure class="photo"><img src="media/live/PathFestival2008.jpg" alt="Path Festival, 2008" loading="lazy"><figcaption>Path Festival, 2008</figcaption></figure>
       <figure class="photo"><img src="media/live/RedemptionLive-ElRey-2010.jpg" alt="El Rey Theatre, 2010" loading="lazy"><figcaption>El Rey Theatre, 2010</figcaption></figure>
@@ -756,8 +766,11 @@
     function armFirstGesture() {
       var evs = ['pointerdown', 'keydown', 'touchend'];
       function go(e) {
+        var t = e.target;
+        // Posters and the poster viewer never start the music. Stay armed for the next real tap.
+        if (t && t.closest && t.closest('.flyer, .lightbox')) return;
         evs.forEach(function (n) { document.removeEventListener(n, go, true); });
-        if (e.target && (cd.contains(e.target) || radio.contains(e.target))) return;
+        if (t && (cd.contains(t) || radio.contains(t))) return;
         au.play().catch(function () {});
       }
       evs.forEach(function (n) { document.addEventListener(n, go, true); });
