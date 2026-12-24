@@ -15,6 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Yellowtail&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Space+Mono:wght@400;700&family=Permanent+Marker&family=Londrina+Solid:wght@400;900&display=swap" rel="stylesheet">
 <style>
+  @font-face { font-family: 'Abigaz'; src: url(media/fonts/abigaz.woff2) format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
   :root {
     --ink: #14110d;
     --ink-soft: #1b1712;
@@ -28,6 +29,7 @@
     --font-mono: 'Space Mono', monospace;
     --font-marker: 'Permanent Marker', 'Marker Felt', cursive;
     --font-name: 'Londrina Solid', 'Anton', sans-serif;
+    --font-head: 'Abigaz', 'Fraunces', serif;
     --cd: clamp(150px, 40vw, 230px);
     --space: clamp(5.5rem, 12vw, 10rem);
   }
@@ -118,8 +120,8 @@
   .alt { background: var(--ink-soft); }
 
   h2.title {
-    font-family: var(--font-body); font-weight: 300; letter-spacing: -0.015em;
-    font-size: clamp(2.3rem, 6vw, 4rem); line-height: 1.05; margin-bottom: clamp(2.2rem, 5vw, 3.6rem);
+    font-family: var(--font-head); font-weight: 400; letter-spacing: 0;
+    font-size: clamp(1.55rem, 6.4vw, 3.5rem); line-height: 1.14; margin-bottom: clamp(2.2rem, 5vw, 3.6rem);
   }
   .lede { font-size: clamp(1.1rem, 2.2vw, 1.3rem); color: var(--paper); max-width: 52ch; }
 
@@ -161,7 +163,7 @@
   /* ---------- WHERE WE HAVE PLAYED ---------- */
   .record { display: grid; gap: 2.2rem 2rem; grid-template-columns: 1fr; margin-bottom: clamp(3rem, 7vw, 5rem); }
   .record-item { border-top: 1px solid var(--line); padding-top: 1.1rem; }
-  .record-item h3 { font-family: var(--font-body); font-weight: 400; font-size: 1.45rem; line-height: 1.2; margin-bottom: 0.4rem; }
+  .record-item h3 { font-family: var(--font-head); font-weight: 400; font-size: 1.4rem; line-height: 1.2; margin-bottom: 0.4rem; }
   .record-item p { color: var(--paper-dim); font-size: 1rem; max-width: 34ch; }
   .photos { display: grid; gap: 0.9rem; grid-template-columns: repeat(2, 1fr); }
   .photo { position: relative; overflow: hidden; background: #000; aspect-ratio: 4/3; margin: 0; }
@@ -209,7 +211,7 @@
   .fence .ground { left: 0; right: 0; bottom: 0; height: 5.5rem; background: url(media/art/ground.svg) repeat-x center top / 600px 70px, linear-gradient(to bottom, transparent 26px, rgba(8,6,4,0.55) 26px); }
   .fence .wrap { z-index: 3; }
   .devotion { display: grid; gap: 1.2rem; grid-template-columns: 1fr; margin-bottom: clamp(3rem, 7vw, 5rem); }
-  .devotion h3 { font-family: var(--font-body); font-style: italic; font-weight: 300; font-size: clamp(1.7rem, 4vw, 2.5rem); line-height: 1.15; color: var(--gold); }
+  .devotion h3 { font-family: var(--font-head); font-style: normal; font-weight: 400; font-size: clamp(1.4rem, 5.4vw, 2.4rem); line-height: 1.2; color: var(--gold); }
   .devotion p { font-size: 1.08rem; color: var(--paper); max-width: 56ch; }
   .board { display: grid; gap: 2.6rem 1.4rem; grid-template-columns: repeat(2, 1fr); padding: 1.4rem 0.4rem 0; }
   .flyer { position: relative; aspect-ratio: 3/4; transform: rotate(var(--r, 0deg)) translateY(var(--y, 0)); box-shadow: 0 10px 22px rgba(0,0,0,0.55), 0 1px 0 rgba(0,0,0,0.5); background: #2a241b; filter: sepia(0.1) contrast(1.02); }
@@ -253,13 +255,13 @@
   .glance { display: grid; gap: 2.2rem 2rem; grid-template-columns: 1fr; }
   .fact { border-top: 1px solid var(--line); padding-top: 1rem; }
   .fact h3 { font-family: var(--font-mono); font-size: 0.68rem; font-weight: 400; letter-spacing: 0.12em; text-transform: uppercase; color: var(--paper-dim); margin-bottom: 0.6rem; }
-  .fact .big { font-family: var(--font-body); font-weight: 400; font-size: 1.55rem; line-height: 1.15; display: block; margin-bottom: 0.4rem; }
+  .fact .big { font-family: var(--font-head); font-weight: 400; font-size: 1.4rem; line-height: 1.2; display: block; margin-bottom: 0.4rem; }
   .fact p { font-size: 1rem; color: var(--paper-dim); max-width: 34ch; }
 
   /* ---------- THE SHOW ---------- */
   .rep { display: grid; gap: 2.4rem; grid-template-columns: 1fr; margin-top: clamp(2.4rem, 5vw, 3.6rem); }
   .rep-col { border-top: 1px solid var(--line); padding-top: 1.1rem; }
-  .rep-col h3 { font-family: var(--font-body); font-weight: 400; font-size: 1.55rem; line-height: 1.15; margin-bottom: 0.6rem; }
+  .rep-col h3 { font-family: var(--font-head); font-weight: 400; font-size: 1.5rem; line-height: 1.2; margin-bottom: 0.6rem; }
   .rep-col .who { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.7rem; line-height: 1.7; }
   .rep-col p { font-size: 1rem; color: var(--paper-dim); max-width: 34ch; }
 
@@ -825,15 +827,34 @@
   })();
 
   // No orphaned words: tie the last two words of every text block together, at every screen size.
+  // Headlines use a wide font, so if the tied pair would not fit a line, the headline shrinks a little until it does.
   (function () {
-    var sel = 'h2, h3, p, li, figcaption, .vid-title, .tagline, .big, .who';
-    document.querySelectorAll(sel).forEach(function (el) {
+    function tie(el) {
       var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), last = null, n;
       while ((n = w.nextNode())) { if (n.nodeValue.trim()) last = n; }
       if (!last) return;
       var raw = last.nodeValue, t = raw.replace(/\s+$/, ''), i = t.lastIndexOf(' ');
       if (i > 0) { last.nodeValue = t.slice(0, i) + '\u00a0' + t.slice(i + 1) + raw.slice(t.length); }
-    });
+    }
+    document.querySelectorAll('p, li, figcaption, .vid-title, .tagline, .who').forEach(tie);
+    var heads = document.querySelectorAll('h2.title, .devotion h3, .rep-col h3, .record-item h3, .fact .big');
+    heads.forEach(tie);
+    function overflows(el) {
+      var r = document.createRange(); r.selectNodeContents(el);
+      var tr = r.getBoundingClientRect(), br = el.getBoundingClientRect();
+      return tr.right > br.right + 0.5;
+    }
+    function fit() {
+      heads.forEach(function (el) {
+        el.style.fontSize = '';
+        var base = parseFloat(getComputedStyle(el).fontSize), k = 1;
+        while (overflows(el) && k > 0.62) { k -= 0.04; el.style.fontSize = (base * k).toFixed(2) + 'px'; }
+      });
+    }
+    var timer;
+    window.addEventListener('resize', function () { clearTimeout(timer); timer = setTimeout(fit, 150); });
+    if (document.fonts && document.fonts.ready) { document.fonts.ready.then(fit); } else { fit(); }
+    fit();
   })();
 
   // Build an email from the form so no server is needed.
