@@ -87,7 +87,8 @@
     padding: 1rem 1.25rem 1.6rem;
     background: linear-gradient(to bottom, rgba(14,12,9,calc(0.3 + var(--sa, 0) * 0.66)) 55%, rgba(14,12,9,0));
   }
-  .wordmark { display: none; font-family: var(--font-script); font-size: 1.55rem; line-height: 1; text-decoration: none; white-space: nowrap; }
+  .wordmark { display: block; line-height: 0; text-decoration: none; flex: none; }
+  .wordmark img { display: block; height: 34px; width: auto; filter: drop-shadow(0 2px 8px rgba(0,0,0,0.55)); }
   .wordmark span { color: var(--gold); }
   .wordmark { text-shadow: 0 1px 10px rgba(0,0,0,0.75); }
   nav .btn { padding: 0.6rem 0.9rem; font-size: 0.64rem; white-space: nowrap; }
@@ -360,9 +361,18 @@
   .lb-prev { left: 0.7rem; top: 50%; transform: translateY(-50%); }
   .lb-next { right: 0.7rem; top: 50%; transform: translateY(-50%); }
 
+  @media (max-width: 419px) {
+    nav { gap: 0.4rem; padding-inline: 0.8rem; }
+    .wordmark img { height: 28px; }
+    .nav-right { gap: 0.45rem; }
+    .radio { gap: 0.35rem; padding: 0.3rem 0.45rem; }
+    .radio-grille { display: none; }
+    nav .btn { padding: 0.55rem 0.6rem; font-size: 0.6rem; letter-spacing: 0.05em; }
+  }
+
   /* ---------- LARGER SCREENS ---------- */
   @media (min-width: 640px) {
-    .wordmark { display: inline; }
+    .wordmark img { height: 48px; }
     .record { grid-template-columns: repeat(2, 1fr); }
     .photos { grid-template-columns: repeat(4, 1fr); }
     .vids { grid-template-columns: repeat(3, 1fr); }
@@ -417,7 +427,7 @@
 <div class="bg-scrim"></div>
 
 <nav>
-  <a class="wordmark" href="#top">Redemption <span>Sevenfold</span></a>
+  <a class="wordmark" href="#top" aria-label="Redemption Sevenfold, back to top"><img src="media/art/logo.svg" alt="Redemption Sevenfold" width="345" height="126"></a>
   <div class="nav-right">
   <!-- KJAH radio: controls the same song as the CD. Hidden until media/dance-for-jah.mp3 exists. -->
   <button class="radio" id="radio" type="button" aria-label="Play KJAH, Dance For JAH" aria-pressed="false" hidden>
